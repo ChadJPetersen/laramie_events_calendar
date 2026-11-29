@@ -197,15 +197,6 @@ UID:39627@visitlaramie.org
 URL:https://www.visitlaramie.org/event/wyoming-womens-history-house-holiday-market-%26-open-house/39627/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261128
-DESCRIPTION:UW Cowboy Football Cowboys vs. UConn\nMore info: https://www.visitlaramie.org/event/uw-cowboy-football-cowboys-vs-uconn/38793/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-07-24-130003_EC5326B0-C162-83C5-E3332C529DB1BC28_ec55cd0c-d60a-f471-c3c0e566c3c1d7a2.png\nCategories: Community\, University of Wyoming\, Sports\, Family Fun\, Social Events
-GEO:41.311627;-105.564677
-LOCATION:War Memorial Stadium
-SUMMARY:UW Cowboy Football Cowboys vs. UConn
-UID:38793@visitlaramie.org
-URL:https://www.visitlaramie.org/event/uw-cowboy-football-cowboys-vs-uconn/38793/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:Gifted Collection: Brett Weston Archive\nMore info: https://www.visitlaramie.org/event/gifted-collection%3a-brett-weston-archive/39497/\nVenue: University of Wyoming Art Museum\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-art-museum/234/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-15-110539_85480208-C42C-E9DF-FB1F38FB1FFDA4DF_85497a61-9d8f-95d9-78e1ab7b3a22fdf1.png\nCategories: History\, University of Wyoming\, Performing Arts & Culture
 GEO:41.314165;-105.568122
@@ -240,15 +231,6 @@ LOCATION:102 S. 2nd St
 SUMMARY:Bingo
 UID:38870@visitlaramie.org
 URL:https://www.visitlaramie.org/event/bingo/38870/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261128
-DESCRIPTION:Grand Opening of Tough Guys Winter Lights Festival\nMore info: https://www.visitlaramie.org/event/grand-opening-of-tough-guys-winter-lights-festival/39574/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-26-121657_BE5B8B13-04AA-8620-394F875A5891AD53_be754791-deb9-c9d3-333f8a38e07b12df.png\nCategories: Community\, Outdoor Recreation\, Social Events
-GEO:41.306158;-105.573624
-LOCATION:Washington Park
-SUMMARY:Grand Opening of Tough Guys Winter Lights Festival
-UID:39574@visitlaramie.org
-URL:https://www.visitlaramie.org/event/grand-opening-of-tough-guys-winter-lights-festival/39574/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261205
@@ -334,14 +316,6 @@ LOCATION:Buchanan Center for the Performing Arts
 SUMMARY:UWSO: Gala Holiday Concerts
 UID:39319@visitlaramie.org
 URL:https://www.visitlaramie.org/event/uwso%3a-gala-holiday-concerts/39319/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261120
-DESCRIPTION:Tailgate Around DownTown\nMore info: https://www.visitlaramie.org/event/tailgate-around-downtown/39637/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-11-17-133658_305219D9-07C6-6537-E8122C44F9B640CF_306ce639-b47d-1e74-cbe7bdcb660720a5.png\nCategories: Community\, University of Wyoming\, Sports
-GEO:41.311389;-105.595899
-SUMMARY:Tailgate Around DownTown
-UID:39637@visitlaramie.org
-URL:https://www.visitlaramie.org/event/tailgate-around-downtown/39637/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261130
