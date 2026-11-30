@@ -100,15 +100,6 @@ UID:39636@visitlaramie.org
 URL:https://www.visitlaramie.org/event/cowboy-basketball-vs-univ-of-san-diego/39636/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261129
-DESCRIPTION:Artists Market\nMore info: https://www.visitlaramie.org/event/artists-market/39421/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-14-095338_4F39874E-E534-7064-7D65DCEF670ED2B6_4f3cb7e9-b893-df42-e2ec68a988bd5cb1.png\nCategories: Annual Events & Festivals\, Community\, Family Fun
-GEO:41.309522;-105.587753
-LOCATION:Laramie Plains Civic Center
-SUMMARY:Artists Market
-UID:39421@visitlaramie.org
-URL:https://www.visitlaramie.org/event/artists-market/39421/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
 DESCRIPTION:Lights on the Range: Light Trail\nMore info: https://www.visitlaramie.org/event/lights-on-the-range%3a-light-trail/39607/\nVenue: Wyoming Territorial Prison State Historic Site\nVenue Info: https://www.visitlaramie.org/listing/wyoming-territorial-prison-state-historic-site/136/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Prison-and-Wagon_765A2FD7-F20E-40DC-A8DAFB7D8CD7FBCD_f92aeaff-43a3-4ac8-97e91c2523e125d5.jpg\nCategories: Annual Events & Festivals\, Family Fun
 GEO:41.311613;-105.610512
@@ -154,6 +145,14 @@ UID:39634@visitlaramie.org
 URL:https://www.visitlaramie.org/event/cowgirl-basketball-vs-regis-rangers/39634/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261130
+DESCRIPTION:Nellie: The First Woman Governor at America's Milestones\nMore info: https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/\nVenue: American Heritage Center\nVenue Info: https://www.visitlaramie.org/listing/american-heritage-center/2/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-06-25-102922_FC3586F6-96A7-8526-E071C492E95B38BB_fc3817ba-eceb-9cfb-ed0b6c615c82385d.png\nCategories: History\, University of Wyoming\, Wyoming 250
+GEO:41.314165;-105.568122
+SUMMARY:Nellie: The First Woman Governor at America's Milestones
+UID:39452@visitlaramie.org
+URL:https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261128
 DESCRIPTION:Parking Lot Light Show\nMore info: https://www.visitlaramie.org/event/parking-lot-light-show/39608/\nVenue: Wyoming Territorial Prison State Historic Site\nVenue Info: https://www.visitlaramie.org/listing/wyoming-territorial-prison-state-historic-site/136/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/IMG_0802_38F22E6A-38A8-4DC9-A8B22B249AFF52CA_c17458af-703e-4875-b6f0adab9141873f.jpg\nCategories: Annual Events & Festivals\, Family Fun
 GEO:41.311613;-105.610512
@@ -161,14 +160,6 @@ LOCATION:Wyoming Territorial Prison State Historic Site
 SUMMARY:Parking Lot Light Show
 UID:39608@visitlaramie.org
 URL:https://www.visitlaramie.org/event/parking-lot-light-show/39608/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261130
-DESCRIPTION:Nellie: The First Woman Governor at America's Milestones\nMore info: https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/\nVenue: American Heritage Center\nVenue Info: https://www.visitlaramie.org/listing/american-heritage-center/2/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-06-25-102922_FC3586F6-96A7-8526-E071C492E95B38BB_fc3817ba-eceb-9cfb-ed0b6c615c82385d.png\nCategories: History\, University of Wyoming\, Wyoming 250
-GEO:41.314165;-105.568122
-SUMMARY:Nellie: The First Woman Governor at America's Milestones
-UID:39452@visitlaramie.org
-URL:https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261027
@@ -204,15 +195,6 @@ LOCATION:University of Wyoming Art Museum
 SUMMARY:Gifted Collection: Brett Weston Archive
 UID:39497@visitlaramie.org
 URL:https://www.visitlaramie.org/event/gifted-collection%3a-brett-weston-archive/39497/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261129
-DESCRIPTION:UW Cowboys Basketball vs Eastern Washington University\nMore info: https://www.visitlaramie.org/event/uw-cowboys-basketball-vs-eastern-washington-university/39581/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/wyoming-arena-auditorium_0F17B724-5056-A36F-23B4815BE66120F0_0f20229a-5056-a36f-233faed00ec4db4c.jpg\nCategories: University of Wyoming\, Sports
-GEO:41.313461;-105.562374
-LOCATION:UW Arena-Auditorium
-SUMMARY:UW Cowboys Basketball vs Eastern Washington University
-UID:39581@visitlaramie.org
-URL:https://www.visitlaramie.org/event/uw-cowboys-basketball-vs-eastern-washington-university/39581/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261201
@@ -378,15 +360,6 @@ LOCATION:Albany County Public Library
 SUMMARY:Friends of the Albany County Public Library Holiday Book Sale
 UID:39628@visitlaramie.org
 URL:https://www.visitlaramie.org/event/friends-of-the-albany-county-public-library-holiday-book-sale/39628/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-DESCRIPTION:Small Business Weekend\nMore info: https://www.visitlaramie.org/event/small-business-weekend/39621/\nVenue: Coal Creek Coffee Co. (Downtown)\nVenue Info: https://www.visitlaramie.org/listing/coal-creek-coffee-co-(downtown)/28/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Save-the-Date-2025_8C28253F-93E2-4BFF-60EE45AF59F3DB16_8c325a45-0d81-e92d-ee4791b01203c3ba.png\nCategories: Annual Events & Festivals
-GEO:41.311389;-105.595899
-LOCATION:Coal Creek Coffee Co. (Downtown)
-SUMMARY:Small Business Weekend
-UID:39621@visitlaramie.org
-URL:https://www.visitlaramie.org/event/small-business-weekend/39621/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261211
