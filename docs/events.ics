@@ -136,6 +136,15 @@ UID:39648@visitlaramie.org
 URL:https://www.visitlaramie.org/event/holiday-open-house/39648/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261231
+DESCRIPTION:Denim and Diamonds - New Years Eve Bash\nMore info: https://www.visitlaramie.org/event/denim-and-diamonds-new-years-eve-bash/39349/\nVenue: The Cowboy Saloon & Dance Hall\nVenue Info: https://www.visitlaramie.org/listing/the-cowboy-saloon-%26-dance-hall/152/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-09-16-132507_B4E29CC0-EBB8-1A0E-B055FDE7CE8FE3BC_b4f355ad-a6f5-b1be-f46fbefa9913952a.png\nCategories: Concerts & Live Music
+GEO:41.312707;-105.595125
+LOCATION:The Cowboy Saloon & Dance Hall
+SUMMARY:Denim and Diamonds - New Years Eve Bash
+UID:39349@visitlaramie.org
+URL:https://www.visitlaramie.org/event/denim-and-diamonds-new-years-eve-bash/39349/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261202
 DESCRIPTION:Cowgirl Basketball vs. Regis Rangers\nMore info: https://www.visitlaramie.org/event/cowgirl-basketball-vs-regis-rangers/39634/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-01-22-124351_087F1855-00A9-B26F-2191A5CE0EF3F39B_08aaed7c-afd1-21ec-e56b68b26afd1660.png\nCategories: Community\, University of Wyoming\, Sports
 GEO:41.313459;-105.561558
@@ -174,6 +183,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
 DESCRIPTION:Book Signing with Jayme Mansfield at the Country Junction\nMore info: https://www.visitlaramie.org/event/book-signing-with-jayme-mansfield-at-the-country-junction/39653/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-11-20-094323_D0B8FAB6-9A78-16DF-7D6DB56C57A9058A_d0b99fd5-aaf3-6bd5-8ad0e130c3b71304.png\nCategories: Annual Events & Festivals
 GEO:41.296843;-106.139113
+LOCATION:Country Junction
 SUMMARY:Book Signing with Jayme Mansfield at the Country Junction
 UID:39653@visitlaramie.org
 URL:https://www.visitlaramie.org/event/book-signing-with-jayme-mansfield-at-the-country-junction/39653/
@@ -232,18 +242,19 @@ UID:39450@visitlaramie.org
 URL:https://www.visitlaramie.org/event/merry-christmas-from-laramie-wyoming/39450/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261025
-DESCRIPTION:"Is It Better Than the Book?"\, Movie Matinee Series\nMore info: https://www.visitlaramie.org/event/is-it-better-than-the-book%3f-movie-matinee-series/39567/\nVenue: Albany County Public Library\nVenue Info: https://www.visitlaramie.org/listing/albany-county-public-library/1849/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-22-102222_F16D8E4F-A09F-6E68-3E4D6CDFBB5B390F_f1875fe4-acfa-5a29-ded06ba2508bcde7.png\nCategories: Community\, Performing Arts & Culture\, Social Events
-GEO:41.310342;-105.587834
-LOCATION:Albany County Public Library
-SUMMARY:"Is It Better Than the Book?"\, Movie Matinee Series
-UID:39567@visitlaramie.org
-URL:https://www.visitlaramie.org/event/is-it-better-than-the-book%3f-movie-matinee-series/39567/
+DTSTART;VALUE=DATE:20261212
+DESCRIPTION:Laramie Audubon Kids & Families: Winter Wildlife Wonders\nMore info: https://www.visitlaramie.org/event/laramie-audubon-kids-%26-families%3a-winter-wildlife-wonders/39658/\nCategories: Family Fun
+GEO:41.312203;-105.587931
+LOCATION:Trinity Lutheran Church
+SUMMARY:Laramie Audubon Kids & Families: Winter Wildlife Wonders
+UID:39658@visitlaramie.org
+URL:https://www.visitlaramie.org/event/laramie-audubon-kids-%26-families%3a-winter-wildlife-wonders/39658/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
 DESCRIPTION:Cocoa With Santa at The Mountain View\nMore info: https://www.visitlaramie.org/event/cocoa-with-santa-at-the-mountain-view/39651/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-11-20-094146_D060EF2A-A53B-2783-A7B3CC4B1DB5BAAE_d063ef49-bbfe-c982-d669031b0a0fd9e2.png\nCategories: Annual Events & Festivals
 GEO:41.297830;-106.138789
+LOCATION:Mountain View Historic Hotel & Cafe
 SUMMARY:Cocoa With Santa at The Mountain View
 UID:39651@visitlaramie.org
 URL:https://www.visitlaramie.org/event/cocoa-with-santa-at-the-mountain-view/39651/
@@ -255,6 +266,15 @@ GEO:41.307501;-105.585047
 SUMMARY:Holiday Home Tour
 UID:39625@visitlaramie.org
 URL:https://www.visitlaramie.org/event/holiday-home-tour/39625/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261025
+DESCRIPTION:"Is It Better Than the Book?"\, Movie Matinee Series\nMore info: https://www.visitlaramie.org/event/is-it-better-than-the-book%3f-movie-matinee-series/39567/\nVenue: Albany County Public Library\nVenue Info: https://www.visitlaramie.org/listing/albany-county-public-library/1849/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-22-102222_F16D8E4F-A09F-6E68-3E4D6CDFBB5B390F_f1875fe4-acfa-5a29-ded06ba2508bcde7.png\nCategories: Community\, Performing Arts & Culture\, Social Events
+GEO:41.310342;-105.587834
+LOCATION:Albany County Public Library
+SUMMARY:"Is It Better Than the Book?"\, Movie Matinee Series
+UID:39567@visitlaramie.org
+URL:https://www.visitlaramie.org/event/is-it-better-than-the-book%3f-movie-matinee-series/39567/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261213
@@ -391,6 +411,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
 DESCRIPTION:Photos with Mini Highland Cows at The Trading Post\nMore info: https://www.visitlaramie.org/event/photos-with-mini-highland-cows-at-the-trading-post/39652/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-11-20-094248_D07D6CD4-9515-75D2-94C59D021F60E12A_d09d3eea-091b-9be8-dfa665aec6fc89f2.png\nCategories: Annual Events & Festivals
 GEO:41.297755;-106.140054
+LOCATION:The Trading Post Bar
 SUMMARY:Photos with Mini Highland Cows at The Trading Post
 UID:39652@visitlaramie.org
 URL:https://www.visitlaramie.org/event/photos-with-mini-highland-cows-at-the-trading-post/39652/
