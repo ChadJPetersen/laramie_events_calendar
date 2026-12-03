@@ -154,13 +154,13 @@ UID:39349@visitlaramie.org
 URL:https://www.visitlaramie.org/event/denim-and-diamonds-new-years-eve-bash/39349/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261202
-DESCRIPTION:Cowgirl Basketball vs. Regis Rangers\nMore info: https://www.visitlaramie.org/event/cowgirl-basketball-vs-regis-rangers/39634/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-01-22-124351_087F1855-00A9-B26F-2191A5CE0EF3F39B_08aaed7c-afd1-21ec-e56b68b26afd1660.png\nCategories: Community\, University of Wyoming\, Sports
-GEO:41.313459;-105.561558
-LOCATION:UW Arena Auditorium
-SUMMARY:Cowgirl Basketball vs. Regis Rangers
-UID:39634@visitlaramie.org
-URL:https://www.visitlaramie.org/event/cowgirl-basketball-vs-regis-rangers/39634/
+DTSTART;VALUE=DATE:20261212
+DESCRIPTION:Christmas in Centennial\nMore info: https://www.visitlaramie.org/event/christmas-in-centennial/39660/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/2026-Christams-in-Centennial-Poster-8.5x11_0E2E2B42-B640-707F-4DB3935F92C0F8B8_0e3306a0-ef32-be9b-111ffd64f2ae65d2.jpg\nCategories: Annual Events & Festivals\, Family Fun
+GEO:41.299163;-106.142280
+LOCATION:Centennial Elementary School
+SUMMARY:Christmas in Centennial
+UID:39660@visitlaramie.org
+URL:https://www.visitlaramie.org/event/christmas-in-centennial/39660/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261130
@@ -356,15 +356,6 @@ URL:https://www.visitlaramie.org/event/wyoming-public-medias-traveling-photo-exh
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
-DESCRIPTION:Christmas in Centennial\nMore info: https://www.visitlaramie.org/event/christmas-in-centennial/39649/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/images-1-_C1FA7EC4-B8D5-0D8A-6805368D2DEDF111_c1fe58ac-9cc7-8a9f-eef51f1ffdbd71b4.jpg\nCategories: Annual Events & Festivals
-GEO:41.298305;-106.141677
-LOCATION:Throughout the town of Centennial\, Wyoming
-SUMMARY:Christmas in Centennial
-UID:39649@visitlaramie.org
-URL:https://www.visitlaramie.org/event/christmas-in-centennial/39649/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
 DESCRIPTION:Ecstatic Dance\nMore info: https://www.visitlaramie.org/event/ecstatic-dance/39642/\nVenue: Lincoln Community Center\nVenue Info: https://www.visitlaramie.org/listing/lincoln-community-center/254/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/dec-dance-poster_5DA3DA60-D12B-7191-2CA3969CC29057C7_5da4be82-d3f3-beef-7154a8a28a0c73c1.jpg\nCategories: Social Events
 GEO:41.311928;-105.600431
 LOCATION:Lincoln Community Center
@@ -380,15 +371,6 @@ LOCATION:UW Buchanan Center Room 1010
 SUMMARY:Learn to play music from Bali!
 UID:39408@visitlaramie.org
 URL:https://www.visitlaramie.org/event/learn-to-play-music-from-bali!/39408/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261202
-DESCRIPTION:Cowboy Basketball Vs. Austin Peay\nMore info: https://www.visitlaramie.org/event/cowboy-basketball-vs-austin-peay/39635/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-01-22-124246_0843794F-C365-8251-F852A7E8A4CFB686_086c4019-a95e-acd4-8f849364737a91b5.png\nCategories: Community\, University of Wyoming\, Sports
-GEO:41.313459;-105.561558
-LOCATION:UW Arena Auditorium
-SUMMARY:Cowboy Basketball Vs. Austin Peay
-UID:39635@visitlaramie.org
-URL:https://www.visitlaramie.org/event/cowboy-basketball-vs-austin-peay/39635/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261216
