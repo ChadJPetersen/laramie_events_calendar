@@ -66,7 +66,7 @@ URL:https://www.visitlaramie.org/event/founding-collection%3a-wpa-art/39516/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
-DESCRIPTION:Christmas at The Barn\nMore info: https://www.visitlaramie.org/event/christmas-at-the-barn/39650/\nCategories: Family Fun
+DESCRIPTION:Christmas at The Barn\nMore info: https://www.visitlaramie.org/event/christmas-at-the-barn/39650/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/12.12.26-Barn-Christmas_67699E7C-0D5F-5BDE-7FF167ECF6E103D0_676a359d-e68b-278c-1aece13bf008e968.png\nCategories: Family Fun
 GEO:41.320276;-105.636183
 LOCATION:Ranwell Equine Center
 SUMMARY:Christmas at The Barn
@@ -107,6 +107,15 @@ LOCATION:The Cowboy Saloon & Dance Hall
 SUMMARY:Jason Moore Concert
 UID:39487@visitlaramie.org
 URL:https://www.visitlaramie.org/event/jason-moore-concert/39487/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261205
+DESCRIPTION:Snowy Mountain Christmas Bazaar\nMore info: https://www.visitlaramie.org/event/snowy-mountain-christmas-bazaar/39662/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-03-122712_65CA3797-AB11-2680-47393643BE09393E_65e423a6-0cc6-e244-2ab0757158cf9528.png\nCategories: Annual Events & Festivals\, Family Fun\, Social Events
+GEO:41.318778;-105.631922
+LOCATION:Black Fox on Welsh
+SUMMARY:Snowy Mountain Christmas Bazaar
+UID:39662@visitlaramie.org
+URL:https://www.visitlaramie.org/event/snowy-mountain-christmas-bazaar/39662/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261205
@@ -252,7 +261,7 @@ URL:https://www.visitlaramie.org/event/merry-christmas-from-laramie-wyoming/3945
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
-DESCRIPTION:Laramie Audubon Kids & Families: Winter Wildlife Wonders\nMore info: https://www.visitlaramie.org/event/laramie-audubon-kids-%26-families%3a-winter-wildlife-wonders/39658/\nCategories: Family Fun
+DESCRIPTION:Laramie Audubon Kids & Families: Winter Wildlife Wonders\nMore info: https://www.visitlaramie.org/event/laramie-audubon-kids-%26-families%3a-winter-wildlife-wonders/39658/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-03-132003_67AA5EE0-FF99-EC53-A1B144A6391689EA_67aadf74-b8d2-cd88-a7045e4b1c23881f.png\nCategories: Family Fun
 GEO:41.312203;-105.587931
 LOCATION:Trinity Lutheran Church
 SUMMARY:Laramie Audubon Kids & Families: Winter Wildlife Wonders
@@ -337,15 +346,6 @@ UID:39455@visitlaramie.org
 URL:https://www.visitlaramie.org/event/wyoming-voices%3a-our-stories-of-america/39455/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:EXPLORERS NIGHT  /  Warmth Without Gear: The Super Shelter\nMore info: https://www.visitlaramie.org/event/explorers-night-warmth-without-gear%3a-the-super-shelter/39604/\nVenue: Laramie's Basecamp\nVenue Info: https://www.visitlaramie.org/listing/laramies-basecamp/384/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/EXPLORERSNIGHT_SAR-1_5911F34F-FECB-4C17-DEE52C3181632F51_59142f68-dad4-44f5-8daffa93d6cc19e9.png\nCategories: Outdoor Recreation
-GEO:41.311263;-105.595108
-LOCATION:Laramie's Basecamp
-SUMMARY:EXPLORERS NIGHT  /  Warmth Without Gear: The Super Shelter
-UID:39604@visitlaramie.org
-URL:https://www.visitlaramie.org/event/explorers-night-warmth-without-gear%3a-the-super-shelter/39604/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
 DESCRIPTION:Wyoming Public Media's Traveling Photo Exhibit: Presentation by Spencer Pelton\nMore info: https://www.visitlaramie.org/event/wyoming-public-medias-traveling-photo-exhibit%3a-presentation-by-spencer-pelton/39051/\nVenue: American Heritage Center\nVenue Info: https://www.visitlaramie.org/listing/american-heritage-center/2/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-06-05-114942_F8EA77DF-EA2C-65E0-994A4B18AD137CCE_f93203a0-d127-8bf0-73413c2e2a01d574.png\nCategories: History\, University of Wyoming\, Wyoming 250
 GEO:41.314165;-105.568122
@@ -371,6 +371,15 @@ LOCATION:UW Buchanan Center Room 1010
 SUMMARY:Learn to play music from Bali!
 UID:39408@visitlaramie.org
 URL:https://www.visitlaramie.org/event/learn-to-play-music-from-bali!/39408/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261219
+DESCRIPTION:National Wreaths Across America Day\nMore info: https://www.visitlaramie.org/event/national-wreaths-across-america-day/39661/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/WAA_Logo-2026_35A9EF8C-C464-C6B0-C6322B683EA42690_360e8ffd-0c88-388f-69da0aad0e433472.jpg\nCategories: Volunteering
+GEO:41.315062;-105.575284
+LOCATION:Greenhill Cemetery
+SUMMARY:National Wreaths Across America Day
+UID:39661@visitlaramie.org
+URL:https://www.visitlaramie.org/event/national-wreaths-across-america-day/39661/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261216
