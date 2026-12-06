@@ -73,15 +73,6 @@ UID:39514@visitlaramie.org
 URL:https://www.visitlaramie.org/event/donor-collection%3a-e-g-meyer-family-collection/39514/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261201
-DESCRIPTION:Founding Collection: WPA Art\nMore info: https://www.visitlaramie.org/event/founding-collection%3a-wpa-art/39516/\nVenue: University of Wyoming Art Museum\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-art-museum/234/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-16-101724_B70C60B5-F824-6A41-0715590BCC2DE472_b70d4363-e27d-f8c2-de242e3f4fde81da.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture\, Education
-GEO:41.314165;-105.568122
-LOCATION:University of Wyoming Art Museum
-SUMMARY:Founding Collection: WPA Art
-UID:39516@visitlaramie.org
-URL:https://www.visitlaramie.org/event/founding-collection%3a-wpa-art/39516/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
 DESCRIPTION:Christmas at The Barn\nMore info: https://www.visitlaramie.org/event/christmas-at-the-barn/39650/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/12.12.26-Barn-Christmas_67699E7C-0D5F-5BDE-7FF167ECF6E103D0_676a359d-e68b-278c-1aece13bf008e968.png\nCategories: Family Fun
 GEO:41.320276;-105.636183
@@ -97,15 +88,6 @@ GEO:41.311367;-105.591101
 SUMMARY:UW Theater and Dance Presents: Nutcracker
 UID:39325@visitlaramie.org
 URL:https://www.visitlaramie.org/event/uw-theater-and-dance-presents%3a-nutcracker/39325/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DESCRIPTION:Art Supply Swap\nMore info: https://www.visitlaramie.org/event/art-supply-swap/39643/\nVenue: Pop Up Paint Party\nVenue Info: https://www.visitlaramie.org/listing/pop-up-paint-party/294/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/fabric-bleach-art_9BEDE803-ED6E-DC20-1E40098F215CC6AB_9c14944a-beac-0f59-a0d564f80f42dcdb.png\nCategories: Community\, Social Events\, Craft Classes & Workshops
-GEO:41.311285;-105.593433
-LOCATION:Pop Up Paint Party
-SUMMARY:Art Supply Swap
-UID:39643@visitlaramie.org
-URL:https://www.visitlaramie.org/event/art-supply-swap/39643/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261201
@@ -124,24 +106,6 @@ LOCATION:The Gryphon Theatre
 SUMMARY:Open Jams
 UID:39669@visitlaramie.org
 URL:https://www.visitlaramie.org/event/open-jams/39669/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DESCRIPTION:Snowy Mountain Christmas Bazaar\nMore info: https://www.visitlaramie.org/event/snowy-mountain-christmas-bazaar/39662/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-03-122712_65CA3797-AB11-2680-47393643BE09393E_65e423a6-0cc6-e244-2ab0757158cf9528.png\nCategories: Annual Events & Festivals\, Family Fun\, Social Events
-GEO:41.318778;-105.631922
-LOCATION:Black Fox on Welsh
-SUMMARY:Snowy Mountain Christmas Bazaar
-UID:39662@visitlaramie.org
-URL:https://www.visitlaramie.org/event/snowy-mountain-christmas-bazaar/39662/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DESCRIPTION:Cowboy Basketball vs. Univ. of San Diego\nMore info: https://www.visitlaramie.org/event/cowboy-basketball-vs-univ-of-san-diego/39636/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-01-22-124246_0843794F-C365-8251-F852A7E8A4CFB686_086c4019-a95e-acd4-8f849364737a91b5.png\nCategories: Community\, University of Wyoming\, Sports
-GEO:41.313459;-105.561558
-LOCATION:UW Arena Auditorium
-SUMMARY:Cowboy Basketball vs. Univ. of San Diego
-UID:39636@visitlaramie.org
-URL:https://www.visitlaramie.org/event/cowboy-basketball-vs-univ-of-san-diego/39636/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261218
@@ -224,6 +188,15 @@ UID:39452@visitlaramie.org
 URL:https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270105
+DESCRIPTION:Founding Collection: WPA Art\nMore info: https://www.visitlaramie.org/event/founding-collection%3a-wpa-art/39517/\nVenue: University of Wyoming Art Museum\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-art-museum/234/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-16-101724_B70C60B5-F824-6A41-0715590BCC2DE472_b70d4363-e27d-f8c2-de242e3f4fde81da.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture\, Education
+GEO:41.314165;-105.568122
+LOCATION:University of Wyoming Art Museum
+SUMMARY:Founding Collection: WPA Art
+UID:39517@visitlaramie.org
+URL:https://www.visitlaramie.org/event/founding-collection%3a-wpa-art/39517/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261027
 DESCRIPTION:Dog Days at the Library\nMore info: https://www.visitlaramie.org/event/dog-days-at-the-library/39478/\nVenue: Albany County Public Library\nVenue Info: https://www.visitlaramie.org/listing/albany-county-public-library/1849/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-13-130024_227A36A6-DC73-3157-882A19AB60E778CA_227a8118-e504-c2fb-d185f8c057ca0897.png\nCategories: Community\, Craft Classes & Workshops
 GEO:41.310342;-105.587834
@@ -287,15 +260,6 @@ UID:39665@visitlaramie.org
 URL:https://www.visitlaramie.org/event/stay-warm-with-pom%3a-whoville-cocoa-hut-%26-bake-sale/39665/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DESCRIPTION:UMW Christmas Bazaar\nMore info: https://www.visitlaramie.org/event/umw-christmas-bazaar/39483/\nVenue: First United Methodist Church\nVenue Info: https://www.visitlaramie.org/listing/first-united-methodist-church/155/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-30-110729_89EB21F9-FFC3-53A7-B224BA081053B380_89ebcf65-de59-a9e8-ef79164cb0fe3fcb.png\nCategories: Annual Events & Festivals\, Community\, Social Events
-GEO:41.318245;-105.580053
-LOCATION:First United Methodist Church
-SUMMARY:UMW Christmas Bazaar
-UID:39483@visitlaramie.org
-URL:https://www.visitlaramie.org/event/umw-christmas-bazaar/39483/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:Merry Christmas from Laramie Wyoming\nMore info: https://www.visitlaramie.org/event/merry-christmas-from-laramie-wyoming/39450/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-08-105047_1C8B58BB-E83C-67DB-2C49A42A9D4DEDF8_1c9a173f-e4f1-db06-f883a8bd95c18256.png\nCategories: Community
 GEO:41.308607;-105.560467
@@ -356,6 +320,15 @@ UID:39053@visitlaramie.org
 URL:https://www.visitlaramie.org/event/wyoming-public-medias-traveling-photo-exhibit/39053/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270105
+DESCRIPTION:Global Collection : Masks of the World\nMore info: https://www.visitlaramie.org/event/global-collection-%3a-masks-of-the-world/39462/\nVenue: University of Wyoming Art Museum\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-art-museum/234/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-05-20-101318_BD8D4C9E-BA8C-F3B0-E5DE078649781A01_bd937282-ae8d-0a89-7128ba09c4f30a48.png\nCategories: History\, University of Wyoming\, Performing Arts & Culture
+GEO:41.314165;-105.568122
+LOCATION:University of Wyoming Art Museum
+SUMMARY:Global Collection : Masks of the World
+UID:39462@visitlaramie.org
+URL:https://www.visitlaramie.org/event/global-collection-%3a-masks-of-the-world/39462/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260811
 DESCRIPTION:Bond's Trivia & Tacos Night\nMore info: https://www.visitlaramie.org/event/bonds-trivia-%26-tacos-night/39254/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-08-05-113411_3DEC1633-9E08-310A-4D3DF5D421B30E43_3df91b13-9536-a999-b3740f714b045bfb.png\nCategories: Community\, Social Events
 GEO:41.309652;-105.594751
@@ -399,6 +372,15 @@ UID:39455@visitlaramie.org
 URL:https://www.visitlaramie.org/event/wyoming-voices%3a-our-stories-of-america/39455/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270105
+DESCRIPTION:Donor Collection: E.G. Meyer Family Collection\nMore info: https://www.visitlaramie.org/event/donor-collection%3a-e-g-meyer-family-collection/39513/\nVenue: University of Wyoming Art Museum\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-art-museum/234/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-13-132459_2350B512-0EE1-90F3-3614B660FCE66A09_2359723d-ae6f-0764-00d0389812eabb9c.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture\, Education
+GEO:41.314165;-105.568122
+LOCATION:University of Wyoming Art Museum
+SUMMARY:Donor Collection: E.G. Meyer Family Collection
+UID:39513@visitlaramie.org
+URL:https://www.visitlaramie.org/event/donor-collection%3a-e-g-meyer-family-collection/39513/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
 DESCRIPTION:Ecstatic Dance\nMore info: https://www.visitlaramie.org/event/ecstatic-dance/39642/\nVenue: Lincoln Community Center\nVenue Info: https://www.visitlaramie.org/listing/lincoln-community-center/254/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/dec-dance-poster_5DA3DA60-D12B-7191-2CA3969CC29057C7_5da4be82-d3f3-beef-7154a8a28a0c73c1.jpg\nCategories: Social Events
 GEO:41.311928;-105.600431
@@ -406,6 +388,15 @@ LOCATION:Lincoln Community Center
 SUMMARY:Ecstatic Dance
 UID:39642@visitlaramie.org
 URL:https://www.visitlaramie.org/event/ecstatic-dance/39642/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270105
+DESCRIPTION:Artist & Museum: Hung Liu\nMore info: https://www.visitlaramie.org/event/artist-%26-museum%3a-hung-liu/39467/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-05-20-125533_C35E75D6-AAA7-21CA-88EE350CA355A8A0_c35eef76-a969-9341-bd4f3c9b6ff6b57a.png\nCategories: History\, University of Wyoming\, Education
+GEO:41.314165;-105.568122
+LOCATION:University of Wyoming Art Museum
+SUMMARY:Artist & Museum: Hung Liu
+UID:39467@visitlaramie.org
+URL:https://www.visitlaramie.org/event/artist-%26-museum%3a-hung-liu/39467/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260929
@@ -460,6 +451,15 @@ UID:39628@visitlaramie.org
 URL:https://www.visitlaramie.org/event/friends-of-the-albany-county-public-library-holiday-book-sale/39628/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270105
+DESCRIPTION:Gifted Collection: Brett Weston Archive\nMore info: https://www.visitlaramie.org/event/gifted-collection%3a-brett-weston-archive/39498/\nVenue: University of Wyoming Art Museum\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-art-museum/234/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-15-110539_85480208-C42C-E9DF-FB1F38FB1FFDA4DF_85497a61-9d8f-95d9-78e1ab7b3a22fdf1.png\nCategories: History\, University of Wyoming\, Performing Arts & Culture
+GEO:41.314165;-105.568122
+LOCATION:University of Wyoming Art Museum
+SUMMARY:Gifted Collection: Brett Weston Archive
+UID:39498@visitlaramie.org
+URL:https://www.visitlaramie.org/event/gifted-collection%3a-brett-weston-archive/39498/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261211
 DESCRIPTION:Downtown Laramie Holiday Parade\nMore info: https://www.visitlaramie.org/event/downtown-laramie-holiday-parade/39614/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-11-05-135542_C714A52B-04E7-C65D-CFF9BFB0BCC9C692_c7251ad9-ed3b-46ff-85b93c1d5bd139bd.png\nCategories: Annual Events & Festivals\, Community\, Family Fun
 GEO:41.301607;-105.595959
@@ -486,13 +486,13 @@ UID:39666@visitlaramie.org
 URL:https://www.visitlaramie.org/event/poms-sensory-friendly-santa-sessions/39666/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-DESCRIPTION:Lights on the Range: Light Trail\nMore info: https://www.visitlaramie.org/event/lights-on-the-range%3a-light-trail/39607/\nVenue: Wyoming Territorial Prison State Historic Site\nVenue Info: https://www.visitlaramie.org/listing/wyoming-territorial-prison-state-historic-site/136/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Prison-and-Wagon_765A2FD7-F20E-40DC-A8DAFB7D8CD7FBCD_f92aeaff-43a3-4ac8-97e91c2523e125d5.jpg\nCategories: Annual Events & Festivals\, Family Fun
-GEO:41.311613;-105.610512
-LOCATION:Wyoming Territorial Prison State Historic Site
-SUMMARY:Lights on the Range: Light Trail
-UID:39607@visitlaramie.org
-URL:https://www.visitlaramie.org/event/lights-on-the-range%3a-light-trail/39607/
+DTSTART;VALUE=DATE:20261201
+DESCRIPTION:Founding Collection: WPA Art\nMore info: https://www.visitlaramie.org/event/founding-collection%3a-wpa-art/39516/\nVenue: University of Wyoming Art Museum\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-art-museum/234/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-16-101724_B70C60B5-F824-6A41-0715590BCC2DE472_b70d4363-e27d-f8c2-de242e3f4fde81da.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture\, Education
+GEO:41.314165;-105.568122
+LOCATION:University of Wyoming Art Museum
+SUMMARY:Founding Collection: WPA Art
+UID:39516@visitlaramie.org
+URL:https://www.visitlaramie.org/event/founding-collection%3a-wpa-art/39516/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
