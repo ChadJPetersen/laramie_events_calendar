@@ -126,15 +126,6 @@ UID:39629@visitlaramie.org
 URL:https://www.visitlaramie.org/event/gorgon-gallery-art-show%3a-glimmers/39629/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261009
-DESCRIPTION:Music at the Cathedral\nMore info: https://www.visitlaramie.org/event/music-at-the-cathedral/39447/\nVenue: St. Matthew's Cathedral\nVenue Info: https://www.visitlaramie.org/listing/st-matthews-cathedral/259/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-07-135908_EF7F8D00-03EE-2645-8F648B39268D790E_ef811118-bc8f-028e-693dcf1e11191fde.png\nCategories: Concerts & Live Music\, Community\, Performing Arts & Culture
-GEO:41.312466;-105.592455
-LOCATION:St. Matthew's Cathedral
-SUMMARY:Music at the Cathedral
-UID:39447@visitlaramie.org
-URL:https://www.visitlaramie.org/event/music-at-the-cathedral/39447/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
 DESCRIPTION:Holiday Open House\nMore info: https://www.visitlaramie.org/event/holiday-open-house/39648/\nVenue: Laramie Plains Museum at the Historic Ivinson Mansion\nVenue Info: https://www.visitlaramie.org/listing/laramie-plains-museum-at-the-historic-ivinson-mansion/50/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/2026-HOH-flyer_C1A38F8F-D92E-EC57-B9834557401CEC5E_c1d2c3df-be12-b6f1-fc4f501fdf7d2dce.jpg\nCategories: History
 GEO:41.312068;-105.589055
@@ -171,6 +162,14 @@ UID:39660@visitlaramie.org
 URL:https://www.visitlaramie.org/event/christmas-in-centennial/39660/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261130
+DESCRIPTION:Nellie: The First Woman Governor at America's Milestones\nMore info: https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/\nVenue: American Heritage Center\nVenue Info: https://www.visitlaramie.org/listing/american-heritage-center/2/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-06-25-102922_FC3586F6-96A7-8526-E071C492E95B38BB_fc3817ba-eceb-9cfb-ed0b6c615c82385d.png\nCategories: History\, University of Wyoming\, Wyoming 250
+GEO:41.314165;-105.568122
+SUMMARY:Nellie: The First Woman Governor at America's Milestones
+UID:39452@visitlaramie.org
+URL:https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261128
 DESCRIPTION:Parking Lot Light Show\nMore info: https://www.visitlaramie.org/event/parking-lot-light-show/39608/\nVenue: Wyoming Territorial Prison State Historic Site\nVenue Info: https://www.visitlaramie.org/listing/wyoming-territorial-prison-state-historic-site/136/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/IMG_0802_38F22E6A-38A8-4DC9-A8B22B249AFF52CA_c17458af-703e-4875-b6f0adab9141873f.jpg\nCategories: Annual Events & Festivals\, Family Fun
 GEO:41.311613;-105.610512
@@ -178,14 +177,6 @@ LOCATION:Wyoming Territorial Prison State Historic Site
 SUMMARY:Parking Lot Light Show
 UID:39608@visitlaramie.org
 URL:https://www.visitlaramie.org/event/parking-lot-light-show/39608/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261130
-DESCRIPTION:Nellie: The First Woman Governor at America's Milestones\nMore info: https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/\nVenue: American Heritage Center\nVenue Info: https://www.visitlaramie.org/listing/american-heritage-center/2/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-06-25-102922_FC3586F6-96A7-8526-E071C492E95B38BB_fc3817ba-eceb-9cfb-ed0b6c615c82385d.png\nCategories: History\, University of Wyoming\, Wyoming 250
-GEO:41.314165;-105.568122
-SUMMARY:Nellie: The First Woman Governor at America's Milestones
-UID:39452@visitlaramie.org
-URL:https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270105
@@ -284,14 +275,6 @@ LOCATION:Mountain View Historic Hotel & Cafe
 SUMMARY:Cocoa With Santa at The Mountain View
 UID:39651@visitlaramie.org
 URL:https://www.visitlaramie.org/event/cocoa-with-santa-at-the-mountain-view/39651/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261206
-DESCRIPTION:Holiday Home Tour\nMore info: https://www.visitlaramie.org/event/holiday-home-tour/39625/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/FB-Poster_61AB49B2-F5A4-8120-720242812DC68CD7_61b39c48-d2c0-05c4-cea4670caa58c119.png\nCategories: Community
-GEO:41.307501;-105.585047
-SUMMARY:Holiday Home Tour
-UID:39625@visitlaramie.org
-URL:https://www.visitlaramie.org/event/holiday-home-tour/39625/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261025
