@@ -224,6 +224,15 @@ UID:39497@visitlaramie.org
 URL:https://www.visitlaramie.org/event/gifted-collection%3a-brett-weston-archive/39497/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261210
+DESCRIPTION:NFR Watch Party at the Cowboy Saloon\nMore info: https://www.visitlaramie.org/event/nfr-watch-party-at-the-cowboy-saloon/39672/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/922146858_1778741537584358_5507739466036064203_n_316C8BB1-B038-D31A-E5ABB8071D33CACA_31779327-c895-541f-4171b6075311f6bf.jpg\nCategories: Social Events
+GEO:41.312707;-105.595125
+LOCATION:The Cowboy Saloon and Dance Hall
+SUMMARY:NFR Watch Party at the Cowboy Saloon
+UID:39672@visitlaramie.org
+URL:https://www.visitlaramie.org/event/nfr-watch-party-at-the-cowboy-saloon/39672/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:Artist & Museum: Hung Liu\nMore info: https://www.visitlaramie.org/event/artist-%26-museum%3a-hung-liu/39464/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-05-20-125533_C35E75D6-AAA7-21CA-88EE350CA355A8A0_c35eef76-a969-9341-bd4f3c9b6ff6b57a.png\nCategories: History\, University of Wyoming\, Education
 GEO:41.314165;-105.568122
