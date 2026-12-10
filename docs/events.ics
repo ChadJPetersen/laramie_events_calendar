@@ -99,15 +99,6 @@ UID:39461@visitlaramie.org
 URL:https://www.visitlaramie.org/event/global-collection-%3a-masks-of-the-world/39461/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261209
-DESCRIPTION:Open Jams\nMore info: https://www.visitlaramie.org/event/open-jams/39669/\nVenue: The Gryphon Theatre\nVenue Info: https://www.visitlaramie.org/listing/the-gryphon-theatre/426/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-04-134740_9C2EABFE-ACA4-129D-40EACB417AA57179_9c40f2f7-c634-fabc-0afcbb284714e957.png\nCategories: Concerts & Live Music\, Community\, Performing Arts & Culture\, Craft Classes & Workshops
-GEO:41.309522;-105.587753
-LOCATION:The Gryphon Theatre
-SUMMARY:Open Jams
-UID:39669@visitlaramie.org
-URL:https://www.visitlaramie.org/event/open-jams/39669/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261218
 DESCRIPTION:Jason Moore Concert\nMore info: https://www.visitlaramie.org/event/jason-moore-concert/39487/\nVenue: The Cowboy Saloon & Dance Hall\nVenue Info: https://www.visitlaramie.org/listing/the-cowboy-saloon-%26-dance-hall/152/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-14-095621_4F5108B2-B473-B964-3E84F394C61A68AB_4f551a87-0b25-53e5-0a8c72b7659578de.png\nCategories: Concerts & Live Music
 GEO:41.312707;-105.595125
@@ -407,14 +398,6 @@ LOCATION:UW Buchanan Center Room 1010
 SUMMARY:Learn to play music from Bali!
 UID:39408@visitlaramie.org
 URL:https://www.visitlaramie.org/event/learn-to-play-music-from-bali!/39408/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261205
-DESCRIPTION:Flashback Cinema: Elf\nMore info: https://www.visitlaramie.org/event/flashback-cinema%3a-elf/39668/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-04-132958_9B86CA86-0564-A8F7-5C6DB1349ED47849_9bac55b6-a187-8ce0-69e3ac1ebef27bec.png\nCategories: Community\, Family Fun
-GEO:41.309950;-105.560391
-SUMMARY:Flashback Cinema: Elf
-UID:39668@visitlaramie.org
-URL:https://www.visitlaramie.org/event/flashback-cinema%3a-elf/39668/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261219
