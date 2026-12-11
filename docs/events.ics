@@ -29,6 +29,15 @@ UID:39463@visitlaramie.org
 URL:https://www.visitlaramie.org/event/andy-warhol%3a-99-photos/39463/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261214
+DESCRIPTION:Cowboy Basketball vs. Winthrop University\nMore info: https://www.visitlaramie.org/event/cowboy-basketball-vs-winthrop-university/39690/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-01-22-124246_0843794F-C365-8251-F852A7E8A4CFB686_086c4019-a95e-acd4-8f849364737a91b5.png\nCategories: Community\, University of Wyoming\, Sports
+GEO:41.313459;-105.561558
+LOCATION:UW Arena Auditorium
+SUMMARY:Cowboy Basketball vs. Winthrop University
+UID:39690@visitlaramie.org
+URL:https://www.visitlaramie.org/event/cowboy-basketball-vs-winthrop-university/39690/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261211
 DESCRIPTION:POM's Sensory Friendly Santa Sessions\nMore info: https://www.visitlaramie.org/event/poms-sensory-friendly-santa-sessions/39664/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-04-130459_9AB05AF0-02B6-5361-EFA93D3505093C3C_9ab2589c-0895-0763-227939228a74b43b.png\nCategories: Family Fun
 GEO:41.309270;-105.587834
@@ -74,6 +83,15 @@ URL:https://www.visitlaramie.org/event/donor-collection%3a-e-g-meyer-family-coll
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
+DESCRIPTION:Full-Dome Film: Dawn of the Space Age + Startalk\nMore info: https://www.visitlaramie.org/event/full-dome-film%3a-dawn-of-the-space-age-%2b-startalk/39683/\nVenue: University of Wyoming Planetarium\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-planetarium/127/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-05-28-095103_C9F5CCBE-D4A4-8F83-FF2238910AB18671_c9f6200f-a0a2-a9f1-b39c49be9f0435ef.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture
+GEO:41.313697;-105.590676
+LOCATION:University of Wyoming Planetarium
+SUMMARY:Full-Dome Film: Dawn of the Space Age + Startalk
+UID:39683@visitlaramie.org
+URL:https://www.visitlaramie.org/event/full-dome-film%3a-dawn-of-the-space-age-%2b-startalk/39683/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
 DESCRIPTION:Christmas at The Barn\nMore info: https://www.visitlaramie.org/event/christmas-at-the-barn/39650/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/12.12.26-Barn-Christmas_67699E7C-0D5F-5BDE-7FF167ECF6E103D0_676a359d-e68b-278c-1aece13bf008e968.png\nCategories: Family Fun
 GEO:41.320276;-105.636183
 LOCATION:Ranwell Equine Center
@@ -106,6 +124,24 @@ LOCATION:The Cowboy Saloon & Dance Hall
 SUMMARY:Jason Moore Concert
 UID:39487@visitlaramie.org
 URL:https://www.visitlaramie.org/event/jason-moore-concert/39487/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261219
+DESCRIPTION:Live Presentation: Star of the Magi w/ Dr. Kobulnicky\nMore info: https://www.visitlaramie.org/event/live-presentation%3a-star-of-the-magi-w-dr-kobulnicky/39688/\nVenue: University of Wyoming Planetarium\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-planetarium/127/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-10-103431_CA3FF38A-C7E7-0902-075A583C59F2E63E_ca41af5c-b201-32cb-cc214157f15b69e9.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture
+GEO:41.313697;-105.590676
+LOCATION:University of Wyoming Planetarium
+SUMMARY:Live Presentation: Star of the Magi w/ Dr. Kobulnicky
+UID:39688@visitlaramie.org
+URL:https://www.visitlaramie.org/event/live-presentation%3a-star-of-the-magi-w-dr-kobulnicky/39688/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261211
+DESCRIPTION:Live Presentation: Extreme Explorers - Europa Clipper\nMore info: https://www.visitlaramie.org/event/live-presentation%3a-extreme-explorers-europa-clipper/39681/\nVenue: University of Wyoming Planetarium\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-planetarium/127/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-10-101133_C9C8BF4F-E563-0762-8FB5B4071B0D48FC_c9d04b84-ad12-bbbc-b3edd8d47206e047.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture
+GEO:41.313697;-105.590676
+LOCATION:University of Wyoming Planetarium
+SUMMARY:Live Presentation: Extreme Explorers - Europa Clipper
+UID:39681@visitlaramie.org
+URL:https://www.visitlaramie.org/event/live-presentation%3a-extreme-explorers-europa-clipper/39681/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261109
@@ -170,6 +206,15 @@ UID:39608@visitlaramie.org
 URL:https://www.visitlaramie.org/event/parking-lot-light-show/39608/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261218
+DESCRIPTION:Live Presentation: Astrobiology\nMore info: https://www.visitlaramie.org/event/live-presentation%3a-astrobiology/39686/\nVenue: University of Wyoming Planetarium\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-planetarium/127/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-10-103241_CA2FF458-0C55-7304-8FF7AFD45020F633_ca313573-9fe5-6797-499d37cda352d3c7.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture
+GEO:41.313697;-105.590676
+LOCATION:University of Wyoming Planetarium
+SUMMARY:Live Presentation: Astrobiology
+UID:39686@visitlaramie.org
+URL:https://www.visitlaramie.org/event/live-presentation%3a-astrobiology/39686/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270105
 DESCRIPTION:Founding Collection: WPA Art\nMore info: https://www.visitlaramie.org/event/founding-collection%3a-wpa-art/39517/\nVenue: University of Wyoming Art Museum\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-art-museum/234/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-16-101724_B70C60B5-F824-6A41-0715590BCC2DE472_b70d4363-e27d-f8c2-de242e3f4fde81da.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture\, Education
 GEO:41.314165;-105.568122
@@ -215,15 +260,6 @@ UID:39497@visitlaramie.org
 URL:https://www.visitlaramie.org/event/gifted-collection%3a-brett-weston-archive/39497/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261210
-DESCRIPTION:NFR Watch Party at the Cowboy Saloon\nMore info: https://www.visitlaramie.org/event/nfr-watch-party-at-the-cowboy-saloon/39672/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/922146858_1778741537584358_5507739466036064203_n_316C8BB1-B038-D31A-E5ABB8071D33CACA_31779327-c895-541f-4171b6075311f6bf.jpg\nCategories: Social Events
-GEO:41.312707;-105.595125
-LOCATION:The Cowboy Saloon and Dance Hall
-SUMMARY:NFR Watch Party at the Cowboy Saloon
-UID:39672@visitlaramie.org
-URL:https://www.visitlaramie.org/event/nfr-watch-party-at-the-cowboy-saloon/39672/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:Artist & Museum: Hung Liu\nMore info: https://www.visitlaramie.org/event/artist-%26-museum%3a-hung-liu/39464/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-05-20-125533_C35E75D6-AAA7-21CA-88EE350CA355A8A0_c35eef76-a969-9341-bd4f3c9b6ff6b57a.png\nCategories: History\, University of Wyoming\, Education
 GEO:41.314165;-105.568122
@@ -242,6 +278,15 @@ UID:38870@visitlaramie.org
 URL:https://www.visitlaramie.org/event/bingo/38870/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270102
+DESCRIPTION:Cowboy Basketball vs. Univ of Nevada\nMore info: https://www.visitlaramie.org/event/cowboy-basketball-vs-univ-of-nevada/39691/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-01-22-124246_0843794F-C365-8251-F852A7E8A4CFB686_086c4019-a95e-acd4-8f849364737a91b5.png\nCategories: Community\, University of Wyoming\, Sports
+GEO:41.313459;-105.561558
+LOCATION:UW Arena Auditorium
+SUMMARY:Cowboy Basketball vs. Univ of Nevada
+UID:39691@visitlaramie.org
+URL:https://www.visitlaramie.org/event/cowboy-basketball-vs-univ-of-nevada/39691/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261219
 DESCRIPTION:Stay Warm with POM: Whoville Cocoa Hut & Bake Sale\nMore info: https://www.visitlaramie.org/event/stay-warm-with-pom%3a-whoville-cocoa-hut-%26-bake-sale/39665/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Whoville-Cocoa-Hut-Flyer-5-_975A5C96-BFA9-2F8F-0E459910A85C0028_976048c9-b251-8f71-5866eb8e618a79c7.png\nCategories: Family Fun
 GEO:41.309270;-105.587834
@@ -257,6 +302,15 @@ GEO:41.308607;-105.560467
 SUMMARY:Merry Christmas from Laramie Wyoming
 UID:39450@visitlaramie.org
 URL:https://www.visitlaramie.org/event/merry-christmas-from-laramie-wyoming/39450/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
+DESCRIPTION:Full-Dome Film: Great Solar System Adventure + Startalk\nMore info: https://www.visitlaramie.org/event/full-dome-film%3a-great-solar-system-adventure-%2b-startalk/39684/\nVenue: University of Wyoming Planetarium\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-planetarium/127/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/08.06.26-Planetarium-Event_CA041991-DF41-E544-44DB36F18402E361_ca068332-c1d1-4130-750824fc0bdadd5c.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture
+GEO:41.313697;-105.590676
+LOCATION:University of Wyoming Planetarium
+SUMMARY:Full-Dome Film: Great Solar System Adventure + Startalk
+UID:39684@visitlaramie.org
+URL:https://www.visitlaramie.org/event/full-dome-film%3a-great-solar-system-adventure-%2b-startalk/39684/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
@@ -374,6 +428,24 @@ URL:https://www.visitlaramie.org/event/donor-collection%3a-e-g-meyer-family-coll
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
+DESCRIPTION:Cowgirl Basketball vs. Idaho Vandals\nMore info: https://www.visitlaramie.org/event/cowgirl-basketball-vs-idaho-vandals/39689/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-01-22-124351_087F1855-00A9-B26F-2191A5CE0EF3F39B_08aaed7c-afd1-21ec-e56b68b26afd1660.png\nCategories: Community\, University of Wyoming\, Sports
+GEO:41.313459;-105.561558
+LOCATION:UW Arena Auditorium
+SUMMARY:Cowgirl Basketball vs. Idaho Vandals
+UID:39689@visitlaramie.org
+URL:https://www.visitlaramie.org/event/cowgirl-basketball-vs-idaho-vandals/39689/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261211
+DESCRIPTION:Liquid Sky: Holiday Hits\nMore info: https://www.visitlaramie.org/event/liquid-sky%3a-holiday-hits/39682/\nVenue: University of Wyoming Planetarium\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-planetarium/127/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-09-28-125305_C9DEC424-C937-55C4-186CF1A3A4CFC337_c9e25d6b-94be-81e7-fd4d7d91bb7f9353.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture
+GEO:41.313697;-105.590676
+LOCATION:University of Wyoming Planetarium
+SUMMARY:Liquid Sky: Holiday Hits
+UID:39682@visitlaramie.org
+URL:https://www.visitlaramie.org/event/liquid-sky%3a-holiday-hits/39682/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
 DESCRIPTION:Ecstatic Dance\nMore info: https://www.visitlaramie.org/event/ecstatic-dance/39642/\nVenue: Lincoln Community Center\nVenue Info: https://www.visitlaramie.org/listing/lincoln-community-center/254/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/dec-dance-poster_5DA3DA60-D12B-7191-2CA3969CC29057C7_5da4be82-d3f3-beef-7154a8a28a0c73c1.jpg\nCategories: Social Events
 GEO:41.311928;-105.600431
 LOCATION:Lincoln Community Center
@@ -415,6 +487,15 @@ GEO:41.314165;-105.568122
 SUMMARY:Nellie: The First Woman Governor at America's Milestones
 UID:39453@visitlaramie.org
 URL:https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39453/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261218
+DESCRIPTION:Live Presentation: Astrobiology\nMore info: https://www.visitlaramie.org/event/live-presentation%3a-astrobiology/39687/\nVenue: University of Wyoming Planetarium\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-planetarium/127/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-10-103241_CA2FF458-0C55-7304-8FF7AFD45020F633_ca313573-9fe5-6797-499d37cda352d3c7.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture
+GEO:41.313697;-105.590676
+LOCATION:University of Wyoming Planetarium
+SUMMARY:Live Presentation: Astrobiology
+UID:39687@visitlaramie.org
+URL:https://www.visitlaramie.org/event/live-presentation%3a-astrobiology/39687/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261216
@@ -468,6 +549,15 @@ LOCATION:University of Wyoming Art Museum
 SUMMARY:Founding Collection: WPA Art
 UID:39516@visitlaramie.org
 URL:https://www.visitlaramie.org/event/founding-collection%3a-wpa-art/39516/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
+DESCRIPTION:Laser Winter Wonderlight\nMore info: https://www.visitlaramie.org/event/laser-winter-wonderlight/39685/\nVenue: University of Wyoming Planetarium\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-planetarium/127/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-10-103002_CA1E003B-ACBB-1775-E6B413A8542705ED_ca1e4461-c2db-fa7d-b9ca95b5d1ed5578.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture
+GEO:41.313697;-105.590676
+LOCATION:University of Wyoming Planetarium
+SUMMARY:Laser Winter Wonderlight
+UID:39685@visitlaramie.org
+URL:https://www.visitlaramie.org/event/laser-winter-wonderlight/39685/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
