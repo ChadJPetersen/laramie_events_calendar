@@ -38,15 +38,6 @@ UID:39690@visitlaramie.org
 URL:https://www.visitlaramie.org/event/cowboy-basketball-vs-winthrop-university/39690/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-DESCRIPTION:POM's Sensory Friendly Santa Sessions\nMore info: https://www.visitlaramie.org/event/poms-sensory-friendly-santa-sessions/39664/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-04-130459_9AB05AF0-02B6-5361-EFA93D3505093C3C_9ab2589c-0895-0763-227939228a74b43b.png\nCategories: Family Fun
-GEO:41.309270;-105.587834
-LOCATION:Laramie Plains Civic Center Room 166
-SUMMARY:POM's Sensory Friendly Santa Sessions
-UID:39664@visitlaramie.org
-URL:https://www.visitlaramie.org/event/poms-sensory-friendly-santa-sessions/39664/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
 DESCRIPTION:Cooper Center Holiday Market\nMore info: https://www.visitlaramie.org/event/cooper-center-holiday-market/39638/\nVenue: Cooper Center for Creative Arts\nVenue Info: https://www.visitlaramie.org/listing/cooper-center-for-creative-arts/1804/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-11-17-134406_30916567-92E9-6D64-A3B85257A433829C_309bded1-b223-c4bb-c3fa40e36436fa7d.png\nCategories: Annual Events & Festivals
 GEO:41.322811;-105.591448
@@ -135,15 +126,6 @@ UID:39688@visitlaramie.org
 URL:https://www.visitlaramie.org/event/live-presentation%3a-star-of-the-magi-w-dr-kobulnicky/39688/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-DESCRIPTION:Live Presentation: Extreme Explorers - Europa Clipper\nMore info: https://www.visitlaramie.org/event/live-presentation%3a-extreme-explorers-europa-clipper/39681/\nVenue: University of Wyoming Planetarium\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-planetarium/127/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-10-101133_C9C8BF4F-E563-0762-8FB5B4071B0D48FC_c9d04b84-ad12-bbbc-b3edd8d47206e047.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture
-GEO:41.313697;-105.590676
-LOCATION:University of Wyoming Planetarium
-SUMMARY:Live Presentation: Extreme Explorers - Europa Clipper
-UID:39681@visitlaramie.org
-URL:https://www.visitlaramie.org/event/live-presentation%3a-extreme-explorers-europa-clipper/39681/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261109
 DESCRIPTION:Gorgon Gallery Art Show: Glimmers\nMore info: https://www.visitlaramie.org/event/gorgon-gallery-art-show%3a-glimmers/39629/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-11-14-084221_2EF837AA-F2B5-30C9-1B3DD0E45286275D_2f3c8737-c8bd-7ca3-2501414d07ed0ef9.png\nCategories: Community\, Performing Arts & Culture\, Social Events
 GEO:41.309522;-105.587753
@@ -189,14 +171,6 @@ UID:39660@visitlaramie.org
 URL:https://www.visitlaramie.org/event/christmas-in-centennial/39660/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261130
-DESCRIPTION:Nellie: The First Woman Governor at America's Milestones\nMore info: https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/\nVenue: American Heritage Center\nVenue Info: https://www.visitlaramie.org/listing/american-heritage-center/2/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-06-25-102922_FC3586F6-96A7-8526-E071C492E95B38BB_fc3817ba-eceb-9cfb-ed0b6c615c82385d.png\nCategories: History\, University of Wyoming\, Wyoming 250
-GEO:41.314165;-105.568122
-SUMMARY:Nellie: The First Woman Governor at America's Milestones
-UID:39452@visitlaramie.org
-URL:https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261128
 DESCRIPTION:Parking Lot Light Show\nMore info: https://www.visitlaramie.org/event/parking-lot-light-show/39608/\nVenue: Wyoming Territorial Prison State Historic Site\nVenue Info: https://www.visitlaramie.org/listing/wyoming-territorial-prison-state-historic-site/136/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/IMG_0802_38F22E6A-38A8-4DC9-A8B22B249AFF52CA_c17458af-703e-4875-b6f0adab9141873f.jpg\nCategories: Annual Events & Festivals\, Family Fun
 GEO:41.311613;-105.610512
@@ -204,6 +178,14 @@ LOCATION:Wyoming Territorial Prison State Historic Site
 SUMMARY:Parking Lot Light Show
 UID:39608@visitlaramie.org
 URL:https://www.visitlaramie.org/event/parking-lot-light-show/39608/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261130
+DESCRIPTION:Nellie: The First Woman Governor at America's Milestones\nMore info: https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/\nVenue: American Heritage Center\nVenue Info: https://www.visitlaramie.org/listing/american-heritage-center/2/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-06-25-102922_FC3586F6-96A7-8526-E071C492E95B38BB_fc3817ba-eceb-9cfb-ed0b6c615c82385d.png\nCategories: History\, University of Wyoming\, Wyoming 250
+GEO:41.314165;-105.568122
+SUMMARY:Nellie: The First Woman Governor at America's Milestones
+UID:39452@visitlaramie.org
+URL:https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261218
@@ -436,15 +418,6 @@ UID:39689@visitlaramie.org
 URL:https://www.visitlaramie.org/event/cowgirl-basketball-vs-idaho-vandals/39689/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-DESCRIPTION:Liquid Sky: Holiday Hits\nMore info: https://www.visitlaramie.org/event/liquid-sky%3a-holiday-hits/39682/\nVenue: University of Wyoming Planetarium\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-planetarium/127/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-09-28-125305_C9DEC424-C937-55C4-186CF1A3A4CFC337_c9e25d6b-94be-81e7-fd4d7d91bb7f9353.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture
-GEO:41.313697;-105.590676
-LOCATION:University of Wyoming Planetarium
-SUMMARY:Liquid Sky: Holiday Hits
-UID:39682@visitlaramie.org
-URL:https://www.visitlaramie.org/event/liquid-sky%3a-holiday-hits/39682/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
 DESCRIPTION:Ecstatic Dance\nMore info: https://www.visitlaramie.org/event/ecstatic-dance/39642/\nVenue: Lincoln Community Center\nVenue Info: https://www.visitlaramie.org/listing/lincoln-community-center/254/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/dec-dance-poster_5DA3DA60-D12B-7191-2CA3969CC29057C7_5da4be82-d3f3-beef-7154a8a28a0c73c1.jpg\nCategories: Social Events
 GEO:41.311928;-105.600431
@@ -514,14 +487,6 @@ LOCATION:University of Wyoming Art Museum
 SUMMARY:Gifted Collection: Brett Weston Archive
 UID:39498@visitlaramie.org
 URL:https://www.visitlaramie.org/event/gifted-collection%3a-brett-weston-archive/39498/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-DESCRIPTION:Downtown Laramie Holiday Parade\nMore info: https://www.visitlaramie.org/event/downtown-laramie-holiday-parade/39614/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-11-05-135542_C714A52B-04E7-C65D-CFF9BFB0BCC9C692_c7251ad9-ed3b-46ff-85b93c1d5bd139bd.png\nCategories: Annual Events & Festivals\, Community\, Family Fun
-GEO:41.301607;-105.595959
-SUMMARY:Downtown Laramie Holiday Parade
-UID:39614@visitlaramie.org
-URL:https://www.visitlaramie.org/event/downtown-laramie-holiday-parade/39614/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261128
