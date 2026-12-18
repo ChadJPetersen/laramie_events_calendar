@@ -11,24 +11,6 @@ UID:39463@visitlaramie.org
 URL:https://www.visitlaramie.org/event/andy-warhol%3a-99-photos/39463/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270108
-DESCRIPTION:Cowgirl Wrestling vs Arizona State Univ\nMore info: https://www.visitlaramie.org/event/cowgirl-wrestling-vs-arizona-state-univ/39703/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-14-141552_A02BB0A5-B017-0CF6-65981840C077EC37_a049d6b4-9397-f1ac-d6779e38927100c1.png\nCategories: Community\, University of Wyoming\, Sports
-GEO:41.311367;-105.591101
-LOCATION:Uni-Wyo Sports Complex
-SUMMARY:Cowgirl Wrestling vs Arizona State Univ
-UID:39703@visitlaramie.org
-URL:https://www.visitlaramie.org/event/cowgirl-wrestling-vs-arizona-state-univ/39703/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261217
-DESCRIPTION:Gorgon Gallery Art Show: Glimmers - Closing Coffee Chats\nMore info: https://www.visitlaramie.org/event/gorgon-gallery-art-show%3a-glimmers-closing-coffee-chats/39631/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-11-14-084221_2EF837AA-F2B5-30C9-1B3DD0E45286275D_2f3c8737-c8bd-7ca3-2501414d07ed0ef9.png\nCategories: Community\, Performing Arts & Culture\, Social Events
-GEO:41.309522;-105.587753
-LOCATION:Gorgon Gallery @ Laramie Plains Civic Center
-SUMMARY:Gorgon Gallery Art Show: Glimmers - Closing Coffee Chats
-UID:39631@visitlaramie.org
-URL:https://www.visitlaramie.org/event/gorgon-gallery-art-show%3a-glimmers-closing-coffee-chats/39631/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270104
 DESCRIPTION:Wyoming Voices: Our Stories of America\nMore info: https://www.visitlaramie.org/event/wyoming-voices%3a-our-stories-of-america/39456/\nVenue: American Heritage Center\nVenue Info: https://www.visitlaramie.org/listing/american-heritage-center/2/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-06-24-112708_CAD97750-96F9-68AA-A257B378C72A8FC5_caec755b-957f-9a07-8a5968d17b2f8f7a.png\nCategories: History\, University of Wyoming\, Wyoming 250
 GEO:41.314165;-105.568122
@@ -71,15 +53,6 @@ LOCATION:University of Wyoming Planetarium
 SUMMARY:Live Presentation: Star of the Magi w/ Dr. Kobulnicky
 UID:39688@visitlaramie.org
 URL:https://www.visitlaramie.org/event/live-presentation%3a-star-of-the-magi-w-dr-kobulnicky/39688/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261109
-DESCRIPTION:Gorgon Gallery Art Show: Glimmers\nMore info: https://www.visitlaramie.org/event/gorgon-gallery-art-show%3a-glimmers/39629/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-11-14-084221_2EF837AA-F2B5-30C9-1B3DD0E45286275D_2f3c8737-c8bd-7ca3-2501414d07ed0ef9.png\nCategories: Community\, Performing Arts & Culture\, Social Events
-GEO:41.309522;-105.587753
-LOCATION:Gorgon Gallery @ Laramie Plains Civic Center
-SUMMARY:Gorgon Gallery Art Show: Glimmers
-UID:39629@visitlaramie.org
-URL:https://www.visitlaramie.org/event/gorgon-gallery-art-show%3a-glimmers/39629/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261231
@@ -274,6 +247,15 @@ LOCATION:University of Wyoming Art Museum
 SUMMARY:Artist & Museum: Hung Liu
 UID:39467@visitlaramie.org
 URL:https://www.visitlaramie.org/event/artist-%26-museum%3a-hung-liu/39467/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261220
+DESCRIPTION:Festive Tri-Sport Solstice Social\nMore info: https://www.visitlaramie.org/event/festive-tri-sport-solstice-social/39707/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-17-105255_339A628B-FBE8-ECD8-3B00E8835D3E88D6_33e38fcf-cc61-72bf-31da2758e83c1be2.png\nCategories: Community\, Outdoor Recreation\, Family Fun
+GEO:41.323713;-105.613005
+LOCATION:Tie City Happy Jack Trailhead
+SUMMARY:Festive Tri-Sport Solstice Social
+UID:39707@visitlaramie.org
+URL:https://www.visitlaramie.org/event/festive-tri-sport-solstice-social/39707/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260929
