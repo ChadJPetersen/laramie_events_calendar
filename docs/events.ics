@@ -37,15 +37,6 @@ UID:39461@visitlaramie.org
 URL:https://www.visitlaramie.org/event/global-collection-%3a-masks-of-the-world/39461/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261218
-DESCRIPTION:Jason Moore Concert\nMore info: https://www.visitlaramie.org/event/jason-moore-concert/39487/\nVenue: The Cowboy Saloon & Dance Hall\nVenue Info: https://www.visitlaramie.org/listing/the-cowboy-saloon-%26-dance-hall/152/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-14-095621_4F5108B2-B473-B964-3E84F394C61A68AB_4f551a87-0b25-53e5-0a8c72b7659578de.png\nCategories: Concerts & Live Music
-GEO:41.312707;-105.595125
-LOCATION:The Cowboy Saloon & Dance Hall
-SUMMARY:Jason Moore Concert
-UID:39487@visitlaramie.org
-URL:https://www.visitlaramie.org/event/jason-moore-concert/39487/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261219
 DESCRIPTION:Live Presentation: Star of the Magi w/ Dr. Kobulnicky\nMore info: https://www.visitlaramie.org/event/live-presentation%3a-star-of-the-magi-w-dr-kobulnicky/39688/\nVenue: University of Wyoming Planetarium\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-planetarium/127/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-10-103431_CA3FF38A-C7E7-0902-075A583C59F2E63E_ca41af5c-b201-32cb-cc214157f15b69e9.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture
 GEO:41.313697;-105.590676
@@ -73,12 +64,13 @@ UID:39693@visitlaramie.org
 URL:https://www.visitlaramie.org/event/cowgirl-basketball-vs-unlv/39693/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261130
-DESCRIPTION:Nellie: The First Woman Governor at America's Milestones\nMore info: https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/\nVenue: American Heritage Center\nVenue Info: https://www.visitlaramie.org/listing/american-heritage-center/2/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-06-25-102922_FC3586F6-96A7-8526-E071C492E95B38BB_fc3817ba-eceb-9cfb-ed0b6c615c82385d.png\nCategories: History\, University of Wyoming\, Wyoming 250
-GEO:41.314165;-105.568122
-SUMMARY:Nellie: The First Woman Governor at America's Milestones
-UID:39452@visitlaramie.org
-URL:https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/
+DTSTART;VALUE=DATE:20270101
+DESCRIPTION:First Day Hikes - Wyoming State Prison Hist. Site\nMore info: https://www.visitlaramie.org/event/first-day-hikes-wyoming-state-prison-hist-site/39725/\nVenue: Wyoming Territorial Prison State Historic Site\nVenue Info: https://www.visitlaramie.org/listing/wyoming-territorial-prison-state-historic-site/136/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-18-115950_699D9D0A-AD0F-1468-4759FCDADBFE5132_69be053d-918f-125f-187ddecabb0f866b.png\nCategories: Community\, Outdoor Recreation
+GEO:41.310551;-105.610098
+LOCATION:Wyoming Territorial Prison State Historic Site
+SUMMARY:First Day Hikes - Wyoming State Prison Hist. Site
+UID:39725@visitlaramie.org
+URL:https://www.visitlaramie.org/event/first-day-hikes-wyoming-state-prison-hist-site/39725/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261128
@@ -90,13 +82,12 @@ UID:39608@visitlaramie.org
 URL:https://www.visitlaramie.org/event/parking-lot-light-show/39608/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261218
-DESCRIPTION:Live Presentation: Astrobiology\nMore info: https://www.visitlaramie.org/event/live-presentation%3a-astrobiology/39686/\nVenue: University of Wyoming Planetarium\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-planetarium/127/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-10-103241_CA2FF458-0C55-7304-8FF7AFD45020F633_ca313573-9fe5-6797-499d37cda352d3c7.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture
-GEO:41.313697;-105.590676
-LOCATION:University of Wyoming Planetarium
-SUMMARY:Live Presentation: Astrobiology
-UID:39686@visitlaramie.org
-URL:https://www.visitlaramie.org/event/live-presentation%3a-astrobiology/39686/
+DTSTART;VALUE=DATE:20261130
+DESCRIPTION:Nellie: The First Woman Governor at America's Milestones\nMore info: https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/\nVenue: American Heritage Center\nVenue Info: https://www.visitlaramie.org/listing/american-heritage-center/2/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-06-25-102922_FC3586F6-96A7-8526-E071C492E95B38BB_fc3817ba-eceb-9cfb-ed0b6c615c82385d.png\nCategories: History\, University of Wyoming\, Wyoming 250
+GEO:41.314165;-105.568122
+SUMMARY:Nellie: The First Woman Governor at America's Milestones
+UID:39452@visitlaramie.org
+URL:https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39452/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270105
@@ -170,6 +161,15 @@ UID:39567@visitlaramie.org
 URL:https://www.visitlaramie.org/event/is-it-better-than-the-book%3f-movie-matinee-series/39567/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270106
+DESCRIPTION:Cowgirl Basketball vs. Hawaii\nMore info: https://www.visitlaramie.org/event/cowgirl-basketball-vs-hawaii/39716/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-01-22-124351_087F1855-00A9-B26F-2191A5CE0EF3F39B_08aaed7c-afd1-21ec-e56b68b26afd1660.png\nCategories: Community\, University of Wyoming\, Sports
+GEO:41.313459;-105.561558
+LOCATION:UW Arena Auditorium
+SUMMARY:Cowgirl Basketball vs. Hawaii
+UID:39716@visitlaramie.org
+URL:https://www.visitlaramie.org/event/cowgirl-basketball-vs-hawaii/39716/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:Wyoming Public Media's Traveling Photo Exhibit\nMore info: https://www.visitlaramie.org/event/wyoming-public-medias-traveling-photo-exhibit/39053/\nVenue: American Heritage Center\nVenue Info: https://www.visitlaramie.org/listing/american-heritage-center/2/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-06-05-114942_F8EA77DF-EA2C-65E0-994A4B18AD137CCE_f93203a0-d127-8bf0-73413c2e2a01d574.png\nCategories: History\, University of Wyoming\, Wyoming 250
 GEO:41.314165;-105.568122
@@ -204,23 +204,6 @@ LOCATION:Bond's Brewing Company
 SUMMARY:Bond's Trivia & Tacos Night
 UID:39254@visitlaramie.org
 URL:https://www.visitlaramie.org/event/bonds-trivia-%26-tacos-night/39254/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261130
-DESCRIPTION:Turning The Pages OF America\nMore info: https://www.visitlaramie.org/event/turning-the-pages-of-america/39137/\nVenue: American Heritage Center\nVenue Info: https://www.visitlaramie.org/listing/american-heritage-center/2/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-06-24-112732_CB5182C4-004F-FA77-6DCBF7099A2F1025_cb59f300-ee3e-b461-362f7ea5d3a7f061.png\nCategories: History\, University of Wyoming\, Wyoming 250
-GEO:41.314165;-105.568122
-SUMMARY:Turning The Pages OF America
-UID:39137@visitlaramie.org
-URL:https://www.visitlaramie.org/event/turning-the-pages-of-america/39137/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270109
-DESCRIPTION:Cowgirl Basketball vs. UTEP\nMore info: https://www.visitlaramie.org/event/cowgirl-basketball-vs-utep/39696/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-01-22-124351_087F1855-00A9-B26F-2191A5CE0EF3F39B_08aaed7c-afd1-21ec-e56b68b26afd1660.png\nCategories: Community\, University of Wyoming\, Sports
-GEO:41.313459;-105.561558
-LOCATION:UW Arena Auditorium
-SUMMARY:Cowgirl Basketball vs. UTEP
-UID:39696@visitlaramie.org
-URL:https://www.visitlaramie.org/event/cowgirl-basketball-vs-utep/39696/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261130
@@ -285,21 +268,20 @@ UID:39661@visitlaramie.org
 URL:https://www.visitlaramie.org/event/national-wreaths-across-america-day/39661/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270101
+DESCRIPTION:First Day Hikes - Curt Gowdy State Park\nMore info: https://www.visitlaramie.org/event/first-day-hikes-curt-gowdy-state-park/39726/\nVenue: Curt Gowdy State Park\nVenue Info: https://www.visitlaramie.org/listing/curt-gowdy-state-park/174/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-18-120018_69DC8FA1-D801-017B-8EA14A26B01A2DA1_69ed4c8a-a1a0-ecd5-99493a088c0f0c8f.png\nCategories: Community\, Outdoor Recreation
+GEO:41.185148;-105.243932
+SUMMARY:First Day Hikes - Curt Gowdy State Park
+UID:39726@visitlaramie.org
+URL:https://www.visitlaramie.org/event/first-day-hikes-curt-gowdy-state-park/39726/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270104
 DESCRIPTION:Nellie: The First Woman Governor at America's Milestones\nMore info: https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39453/\nVenue: American Heritage Center\nVenue Info: https://www.visitlaramie.org/listing/american-heritage-center/2/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-06-25-102922_FC3586F6-96A7-8526-E071C492E95B38BB_fc3817ba-eceb-9cfb-ed0b6c615c82385d.png\nCategories: History\, University of Wyoming\, Wyoming 250
 GEO:41.314165;-105.568122
 SUMMARY:Nellie: The First Woman Governor at America's Milestones
 UID:39453@visitlaramie.org
 URL:https://www.visitlaramie.org/event/nellie%3a-the-first-woman-governor-at-americas-milestones/39453/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261218
-DESCRIPTION:Live Presentation: Astrobiology\nMore info: https://www.visitlaramie.org/event/live-presentation%3a-astrobiology/39687/\nVenue: University of Wyoming Planetarium\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-planetarium/127/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-10-103241_CA2FF458-0C55-7304-8FF7AFD45020F633_ca313573-9fe5-6797-499d37cda352d3c7.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture
-GEO:41.313697;-105.590676
-LOCATION:University of Wyoming Planetarium
-SUMMARY:Live Presentation: Astrobiology
-UID:39687@visitlaramie.org
-URL:https://www.visitlaramie.org/event/live-presentation%3a-astrobiology/39687/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270105
@@ -327,23 +309,5 @@ LOCATION:University of Wyoming Art Museum
 SUMMARY:Founding Collection: WPA Art
 UID:39516@visitlaramie.org
 URL:https://www.visitlaramie.org/event/founding-collection%3a-wpa-art/39516/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-DESCRIPTION:Laser Winter Wonderlight\nMore info: https://www.visitlaramie.org/event/laser-winter-wonderlight/39685/\nVenue: University of Wyoming Planetarium\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-planetarium/127/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-10-103002_CA1E003B-ACBB-1775-E6B413A8542705ED_ca1e4461-c2db-fa7d-b9ca95b5d1ed5578.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture
-GEO:41.313697;-105.590676
-LOCATION:University of Wyoming Planetarium
-SUMMARY:Laser Winter Wonderlight
-UID:39685@visitlaramie.org
-URL:https://www.visitlaramie.org/event/laser-winter-wonderlight/39685/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261130
-DESCRIPTION:Earthborn: Group Printmaking Exhibition\nMore info: https://www.visitlaramie.org/event/earthborn%3a-group-printmaking-exhibition/39626/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-08-103727_1BC8A27E-09BA-6F8F-C0FA5D19476D469F_1bcd8a93-f8e3-95ba-2a65cea2948af1ac.png\nCategories: University of Wyoming\, Performing Arts & Culture
-GEO:41.313464;-105.564486
-LOCATION:University of Wyoming\, Visual Arts Building
-SUMMARY:Earthborn: Group Printmaking Exhibition
-UID:39626@visitlaramie.org
-URL:https://www.visitlaramie.org/event/earthborn%3a-group-printmaking-exhibition/39626/
 END:VEVENT
 END:VCALENDAR
