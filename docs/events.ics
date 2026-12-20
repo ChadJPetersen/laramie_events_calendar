@@ -37,13 +37,22 @@ UID:39461@visitlaramie.org
 URL:https://www.visitlaramie.org/event/global-collection-%3a-masks-of-the-world/39461/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DESCRIPTION:Live Presentation: Star of the Magi w/ Dr. Kobulnicky\nMore info: https://www.visitlaramie.org/event/live-presentation%3a-star-of-the-magi-w-dr-kobulnicky/39688/\nVenue: University of Wyoming Planetarium\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-planetarium/127/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-10-103431_CA3FF38A-C7E7-0902-075A583C59F2E63E_ca41af5c-b201-32cb-cc214157f15b69e9.png\nCategories: Community\, University of Wyoming\, Performing Arts & Culture
-GEO:41.313697;-105.590676
-LOCATION:University of Wyoming Planetarium
-SUMMARY:Live Presentation: Star of the Magi w/ Dr. Kobulnicky
-UID:39688@visitlaramie.org
-URL:https://www.visitlaramie.org/event/live-presentation%3a-star-of-the-magi-w-dr-kobulnicky/39688/
+DTSTART;VALUE=DATE:20270119
+DESCRIPTION:Cowboy Basketball vs. UTEP\nMore info: https://www.visitlaramie.org/event/cowboy-basketball-vs-utep/39695/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-01-22-124246_0843794F-C365-8251-F852A7E8A4CFB686_086c4019-a95e-acd4-8f849364737a91b5.png\nCategories: Community\, University of Wyoming\, Sports
+GEO:41.313459;-105.561558
+LOCATION:UW Arena Auditorium
+SUMMARY:Cowboy Basketball vs. UTEP
+UID:39695@visitlaramie.org
+URL:https://www.visitlaramie.org/event/cowboy-basketball-vs-utep/39695/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270119
+DESCRIPTION:Trisha Martinez on the Manito Trail\nMore info: https://www.visitlaramie.org/event/trisha-martinez-on-the-manito-trail/39674/\nVenue: Alice Hardie Stevens Center\nVenue Info: https://www.visitlaramie.org/listing/alice-hardie-stevens-center/51/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-02-05-094254_9D3CBEDD-C374-ED9B-215E555DD60B5AFB_9d3f7af9-fbef-6485-c69f5770928b24d6.png\nCategories: History\, Community\, Education
+GEO:41.312068;-105.589055
+LOCATION:Alice Hardie Stevens Center
+SUMMARY:Trisha Martinez on the Manito Trail
+UID:39674@visitlaramie.org
+URL:https://www.visitlaramie.org/event/trisha-martinez-on-the-manito-trail/39674/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261231
@@ -133,15 +142,6 @@ LOCATION:UW Arena Auditorium
 SUMMARY:Cowboy Basketball vs. Univ of Nevada
 UID:39691@visitlaramie.org
 URL:https://www.visitlaramie.org/event/cowboy-basketball-vs-univ-of-nevada/39691/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DESCRIPTION:Stay Warm with POM: Whoville Cocoa Hut & Bake Sale\nMore info: https://www.visitlaramie.org/event/stay-warm-with-pom%3a-whoville-cocoa-hut-%26-bake-sale/39665/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Whoville-Cocoa-Hut-Flyer-5-_975A5C96-BFA9-2F8F-0E459910A85C0028_976048c9-b251-8f71-5866eb8e618a79c7.png\nCategories: Family Fun
-GEO:41.309270;-105.587834
-LOCATION:8C4H+RV8 - Washington Park
-SUMMARY:Stay Warm with POM: Whoville Cocoa Hut & Bake Sale
-UID:39665@visitlaramie.org
-URL:https://www.visitlaramie.org/event/stay-warm-with-pom%3a-whoville-cocoa-hut-%26-bake-sale/39665/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261201
@@ -257,15 +257,6 @@ LOCATION:UW Arena Auditorium
 SUMMARY:Cowboy Basketball vs. UC Davis
 UID:39694@visitlaramie.org
 URL:https://www.visitlaramie.org/event/cowboy-basketball-vs-uc-davis/39694/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261219
-DESCRIPTION:National Wreaths Across America Day\nMore info: https://www.visitlaramie.org/event/national-wreaths-across-america-day/39661/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/WAA_Logo-2026_35A9EF8C-C464-C6B0-C6322B683EA42690_360e8ffd-0c88-388f-69da0aad0e433472.jpg\nCategories: History\, Volunteering\, Wyoming 250
-GEO:41.315062;-105.575284
-LOCATION:Greenhill Cemetery
-SUMMARY:National Wreaths Across America Day
-UID:39661@visitlaramie.org
-URL:https://www.visitlaramie.org/event/national-wreaths-across-america-day/39661/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270101
