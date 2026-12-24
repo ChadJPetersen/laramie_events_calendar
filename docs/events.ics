@@ -2,13 +2,31 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261201
-DESCRIPTION:Andy Warhol: 99 Photos\nMore info: https://www.visitlaramie.org/event/andy-warhol%3a-99-photos/39463/\nVenue: University of Wyoming Art Museum\nVenue Info: https://www.visitlaramie.org/listing/university-of-wyoming-art-museum/1658/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-07-30-101509_06183010-D4B1-995A-750F7918423610F5_06230f70-f4c8-0df9-63c595565aa3e7f3.png\nCategories: University of Wyoming\, Performing Arts & Culture
-GEO:41.314165;-105.568122
-LOCATION:University of Wyoming Art Museum
-SUMMARY:Andy Warhol: 99 Photos
-UID:39463@visitlaramie.org
-URL:https://www.visitlaramie.org/event/andy-warhol%3a-99-photos/39463/
+DTSTART;VALUE=DATE:20270122
+DESCRIPTION:Wyoming Wrestling: Cowboys vs Utah Valley\nMore info: https://www.visitlaramie.org/event/wyoming-wrestling%3a-cowboys-vs-utah-valley/39502/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-01-22-130126_08F8ADF3-0A67-0A54-E2E2E0BA761CB8BA_090dbe41-f33b-cb50-7318b6bda8fd74c9.png\nCategories: Community\, University of Wyoming\, Sports
+GEO:41.312460;-105.570067
+LOCATION:University of Wyoming
+SUMMARY:Wyoming Wrestling: Cowboys vs Utah Valley
+UID:39502@visitlaramie.org
+URL:https://www.visitlaramie.org/event/wyoming-wrestling%3a-cowboys-vs-utah-valley/39502/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270103
+DESCRIPTION:The Laramie Plains Lions Club 33rd Annual Fishing Derby\nMore info: https://www.visitlaramie.org/event/the-laramie-plains-lions-club-33rd-annual-fishing-derby/39736/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-22-100016_332541BE-01D1-281F-89DDB245075B9953_3349bed3-d71a-288e-b6ea547bb718be5f.png\nCategories: Annual Events & Festivals\, Outdoor Recreation
+GEO:41.308958;-105.620160
+LOCATION:Lake Hattie
+SUMMARY:The Laramie Plains Lions Club 33rd Annual Fishing Derby
+UID:39736@visitlaramie.org
+URL:https://www.visitlaramie.org/event/the-laramie-plains-lions-club-33rd-annual-fishing-derby/39736/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270123
+DESCRIPTION:Cowgirl Basketball vs. New Mexico\nMore info: https://www.visitlaramie.org/event/cowgirl-basketball-vs-new-mexico/39697/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-01-22-124351_087F1855-00A9-B26F-2191A5CE0EF3F39B_08aaed7c-afd1-21ec-e56b68b26afd1660.png\nCategories: Community\, University of Wyoming\, Sports
+GEO:41.313459;-105.561558
+LOCATION:UW Arena Auditorium
+SUMMARY:Cowgirl Basketball vs. New Mexico
+UID:39697@visitlaramie.org
+URL:https://www.visitlaramie.org/event/cowgirl-basketball-vs-new-mexico/39697/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270104
@@ -26,6 +44,15 @@ LOCATION:University of Wyoming Art Museum
 SUMMARY:Donor Collection: E.G. Meyer Family Collection
 UID:39514@visitlaramie.org
 URL:https://www.visitlaramie.org/event/donor-collection%3a-e-g-meyer-family-collection/39514/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261231
+DESCRIPTION:Laramie Jubilee Days Royalty Coronation\nMore info: https://www.visitlaramie.org/event/laramie-jubilee-days-royalty-coronation/39741/\nVenue: Alice Hardie Stevens Center\nVenue Info: https://www.visitlaramie.org/listing/alice-hardie-stevens-center/51/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-22-100156_349CDF58-F441-6D7E-04052963D604D1DB_349d6f95-ff26-ddac-2d728581c6387b8f.png\nCategories: Community\, Family Fun\, Social Events
+GEO:41.312068;-105.589055
+LOCATION:Alice Hardie Stevens Center
+SUMMARY:Laramie Jubilee Days Royalty Coronation
+UID:39741@visitlaramie.org
+URL:https://www.visitlaramie.org/event/laramie-jubilee-days-royalty-coronation/39741/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261201
@@ -62,6 +89,24 @@ LOCATION:Alice Hardie Stevens Center
 SUMMARY:Trisha Martinez on the Manito Trail
 UID:39674@visitlaramie.org
 URL:https://www.visitlaramie.org/event/trisha-martinez-on-the-manito-trail/39674/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261231
+DESCRIPTION:NYE Yacht Rock Party\nMore info: https://www.visitlaramie.org/event/nye-yacht-rock-party/39739/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-22-100300_3401DCB1-BA9B-0D80-8554394587CDD686_3409cdef-07cc-8d90-b707e42f7ad7d88f.png\nCategories: Community\, Social Events
+GEO:41.310593;-105.562504
+LOCATION:Backwards Distilling Co
+SUMMARY:NYE Yacht Rock Party
+UID:39739@visitlaramie.org
+URL:https://www.visitlaramie.org/event/nye-yacht-rock-party/39739/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270123
+DESCRIPTION:Ecstatic Dance\nMore info: https://www.visitlaramie.org/event/ecstatic-dance/39732/\nVenue: Lincoln Community Center\nVenue Info: https://www.visitlaramie.org/listing/lincoln-community-center/254/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/jan-ecstatic-dance-flyer_06460F49-EE96-28EB-0FC24C7527650683_064e4921-9034-a5b3-9b14559505bfc6c7.jpg\nCategories: Community\, Social Events\, Craft Classes & Workshops
+GEO:41.311928;-105.600431
+LOCATION:Lincoln Community Center
+SUMMARY:Ecstatic Dance
+UID:39732@visitlaramie.org
+URL:https://www.visitlaramie.org/event/ecstatic-dance/39732/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261231
@@ -135,6 +180,15 @@ UID:39497@visitlaramie.org
 URL:https://www.visitlaramie.org/event/gifted-collection%3a-brett-weston-archive/39497/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261231
+DESCRIPTION:THE LAST STOP OF 2026 @The Railyard\nMore info: https://www.visitlaramie.org/event/the-last-stop-of-2026-%40the-railyard/39737/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-22-100119_3359A697-E863-B499-F75B2A3CB1722D6A_337f0c58-d742-32b6-04896919f0da1e9d.png\nCategories: Community\, Social Events
+GEO:41.311165;-105.593401
+LOCATION:The Railyard
+SUMMARY:THE LAST STOP OF 2026 @The Railyard
+UID:39737@visitlaramie.org
+URL:https://www.visitlaramie.org/event/the-last-stop-of-2026-%40the-railyard/39737/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:Artist & Museum: Hung Liu\nMore info: https://www.visitlaramie.org/event/artist-%26-museum%3a-hung-liu/39464/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-05-20-125533_C35E75D6-AAA7-21CA-88EE350CA355A8A0_c35eef76-a969-9341-bd4f3c9b6ff6b57a.png\nCategories: History\, University of Wyoming\, Education
 GEO:41.314165;-105.568122
@@ -197,13 +251,13 @@ UID:39501@visitlaramie.org
 URL:https://www.visitlaramie.org/event/wyoming-wrestling%3a-cowboys-vs-arizona-state/39501/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270120
-DESCRIPTION:Make Your Own Sketchbook\nMore info: https://www.visitlaramie.org/event/make-your-own-sketchbook/39644/\nVenue: Pop Up Paint Party\nVenue Info: https://www.visitlaramie.org/listing/pop-up-paint-party/294/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/2_9E11D5B9-C7DA-575C-24FBE3B7CC135BE3_9e2af2c4-d616-b6ce-62ba534a29ec21c8.png\nCategories: Community\, Social Events\, Craft Classes & Workshops
-GEO:41.311285;-105.593433
-LOCATION:Pop Up Paint Party
-SUMMARY:Make Your Own Sketchbook
-UID:39644@visitlaramie.org
-URL:https://www.visitlaramie.org/event/make-your-own-sketchbook/39644/
+DTSTART;VALUE=DATE:20270102
+DESCRIPTION:The Laramie Plains Lions Club 33rd Annual Fishing Derby\nMore info: https://www.visitlaramie.org/event/the-laramie-plains-lions-club-33rd-annual-fishing-derby/39735/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-22-100016_332541BE-01D1-281F-89DDB245075B9953_3349bed3-d71a-288e-b6ea547bb718be5f.png\nCategories: Annual Events & Festivals\, Outdoor Recreation
+GEO:41.308958;-105.620160
+LOCATION:Lake Hattie
+SUMMARY:The Laramie Plains Lions Club 33rd Annual Fishing Derby
+UID:39735@visitlaramie.org
+URL:https://www.visitlaramie.org/event/the-laramie-plains-lions-club-33rd-annual-fishing-derby/39735/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270105
@@ -215,6 +269,15 @@ UID:39462@visitlaramie.org
 URL:https://www.visitlaramie.org/event/global-collection-%3a-masks-of-the-world/39462/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270120
+DESCRIPTION:Make Your Own Sketchbook\nMore info: https://www.visitlaramie.org/event/make-your-own-sketchbook/39644/\nVenue: Pop Up Paint Party\nVenue Info: https://www.visitlaramie.org/listing/pop-up-paint-party/294/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/2_9E11D5B9-C7DA-575C-24FBE3B7CC135BE3_9e2af2c4-d616-b6ce-62ba534a29ec21c8.png\nCategories: Community\, Social Events\, Craft Classes & Workshops
+GEO:41.311285;-105.593433
+LOCATION:Pop Up Paint Party
+SUMMARY:Make Your Own Sketchbook
+UID:39644@visitlaramie.org
+URL:https://www.visitlaramie.org/event/make-your-own-sketchbook/39644/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260811
 DESCRIPTION:Bond's Trivia & Tacos Night\nMore info: https://www.visitlaramie.org/event/bonds-trivia-%26-tacos-night/39254/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-08-05-113411_3DEC1633-9E08-310A-4D3DF5D421B30E43_3df91b13-9536-a999-b3740f714b045bfb.png\nCategories: Community\, Social Events
 GEO:41.309652;-105.594751
@@ -222,6 +285,15 @@ LOCATION:Bond's Brewing Company
 SUMMARY:Bond's Trivia & Tacos Night
 UID:39254@visitlaramie.org
 URL:https://www.visitlaramie.org/event/bonds-trivia-%26-tacos-night/39254/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270122
+DESCRIPTION:Wyoming Wrestling: Cowboys vs Utah Valley Univ\nMore info: https://www.visitlaramie.org/event/wyoming-wrestling%3a-cowboys-vs-utah-valley-univ/39709/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-01-22-130126_08F8ADF3-0A67-0A54-E2E2E0BA761CB8BA_090dbe41-f33b-cb50-7318b6bda8fd74c9.png\nCategories: Community\, University of Wyoming\, Sports
+GEO:41.312616;-105.570928
+LOCATION:University of Wyoming
+SUMMARY:Wyoming Wrestling: Cowboys vs Utah Valley Univ
+UID:39709@visitlaramie.org
+URL:https://www.visitlaramie.org/event/wyoming-wrestling%3a-cowboys-vs-utah-valley-univ/39709/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261130
@@ -241,13 +313,13 @@ UID:39513@visitlaramie.org
 URL:https://www.visitlaramie.org/event/donor-collection%3a-e-g-meyer-family-collection/39513/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270103
-DESCRIPTION:Coffee and Canvas @ The Vee Bar Ranch\nMore info: https://www.visitlaramie.org/event/coffee-and-canvas-%40-the-vee-bar-ranch/39733/\nVenue: Dining at Vee Bar Guest Ranch\nVenue Info: https://www.visitlaramie.org/listing/dining-at-vee-bar-guest-ranch/337/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-21-104725_06BD8102-A283-7266-32F0796E78F5E999_06ff55aa-fad9-7178-5e22a1939fae068c.png\nCategories: Education\, Craft Classes & Workshops
-GEO:41.295961;-106.012811
-LOCATION:Vee Bar Guest Ranch
-SUMMARY:Coffee and Canvas @ The Vee Bar Ranch
-UID:39733@visitlaramie.org
-URL:https://www.visitlaramie.org/event/coffee-and-canvas-%40-the-vee-bar-ranch/39733/
+DTSTART;VALUE=DATE:20270101
+DESCRIPTION:Threshold : A New Years Day Experience\nMore info: https://www.visitlaramie.org/event/threshold-%3a-a-new-years-day-experience/39740/\nVenue: Seek Yoga Studio\nVenue Info: https://www.visitlaramie.org/listing/seek-yoga-studio/477/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-22-100340_3424FC0D-97A8-A950-52F6FAF8AA5689D0_343e906e-ce9c-8799-465ff86a771af30e.png\nCategories: Community
+GEO:41.313179;-105.595024
+LOCATION:Seek Yoga Studio
+SUMMARY:Threshold : A New Years Day Experience
+UID:39740@visitlaramie.org
+URL:https://www.visitlaramie.org/event/threshold-%3a-a-new-years-day-experience/39740/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270105
@@ -257,6 +329,15 @@ LOCATION:University of Wyoming Art Museum
 SUMMARY:Artist & Museum: Hung Liu
 UID:39467@visitlaramie.org
 URL:https://www.visitlaramie.org/event/artist-%26-museum%3a-hung-liu/39467/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270113
+DESCRIPTION:Coffee and Canvas @ The Vee Bar Ranch\nMore info: https://www.visitlaramie.org/event/coffee-and-canvas-%40-the-vee-bar-ranch/39733/\nVenue: Dining at Vee Bar Guest Ranch\nVenue Info: https://www.visitlaramie.org/listing/dining-at-vee-bar-guest-ranch/337/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-21-104725_06BD8102-A283-7266-32F0796E78F5E999_06ff55aa-fad9-7178-5e22a1939fae068c.png\nCategories: Education\, Craft Classes & Workshops
+GEO:41.295961;-106.012811
+LOCATION:Vee Bar Guest Ranch
+SUMMARY:Coffee and Canvas @ The Vee Bar Ranch
+UID:39733@visitlaramie.org
+URL:https://www.visitlaramie.org/event/coffee-and-canvas-%40-the-vee-bar-ranch/39733/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260929
@@ -302,6 +383,15 @@ UID:39498@visitlaramie.org
 URL:https://www.visitlaramie.org/event/gifted-collection%3a-brett-weston-archive/39498/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261231
+DESCRIPTION:New Year's Eve Party: A Roaring 20's Theme\nMore info: https://www.visitlaramie.org/event/new-years-eve-party%3a-a-roaring-20s-theme/39738/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-22-100241_33AFAFDE-DA24-B550-BDA0C9E89F9A933C_33b2b69c-fe1c-3c81-b8e6014103994e08.png\nCategories: Community\, Social Events
+GEO:41.325456;-105.596768
+LOCATION:The Laramie Eagles Club
+SUMMARY:New Year's Eve Party: A Roaring 20's Theme
+UID:39738@visitlaramie.org
+URL:https://www.visitlaramie.org/event/new-years-eve-party%3a-a-roaring-20s-theme/39738/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261128
 DESCRIPTION:5th Annual Tough Guys Winter Lights Festival\nMore info: https://www.visitlaramie.org/event/5th-annual-tough-guys-winter-lights-festival/39575/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-08-104400_BE8FD756-E21E-0174-2E6829860DF1C930_be928796-05ac-e6a1-a6311921f260e6fd.png\nCategories: Community\, Outdoor Recreation\, Social Events
 GEO:41.306158;-105.573624
@@ -318,5 +408,14 @@ LOCATION:University of Wyoming Art Museum
 SUMMARY:Founding Collection: WPA Art
 UID:39516@visitlaramie.org
 URL:https://www.visitlaramie.org/event/founding-collection%3a-wpa-art/39516/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261224
+DESCRIPTION:Christmas Eve Cocoa Party\nMore info: https://www.visitlaramie.org/event/christmas-eve-cocoa-party/39743/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-12-22-111059_35948DE4-EE93-75A3-1DF65EFC36ECAFB0_35a2a0f5-de5e-e266-c7849c57cf4ec5d9.png\nCategories: Community\, Social Events
+GEO:41.310593;-105.562504
+LOCATION:Backwards Distilling Co
+SUMMARY:Christmas Eve Cocoa Party
+UID:39743@visitlaramie.org
+URL:https://www.visitlaramie.org/event/christmas-eve-cocoa-party/39743/
 END:VEVENT
 END:VCALENDAR
