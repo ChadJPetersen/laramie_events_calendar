@@ -172,14 +172,6 @@ UID:39691@visitlaramie.org
 URL:https://www.visitlaramie.org/event/cowboy-basketball-vs-univ-of-nevada/39691/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261201
-DESCRIPTION:Merry Christmas from Laramie Wyoming\nMore info: https://www.visitlaramie.org/event/merry-christmas-from-laramie-wyoming/39450/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-10-08-105047_1C8B58BB-E83C-67DB-2C49A42A9D4DEDF8_1c9a173f-e4f1-db06-f883a8bd95c18256.png\nCategories: Community
-GEO:41.308607;-105.560467
-SUMMARY:Merry Christmas from Laramie Wyoming
-UID:39450@visitlaramie.org
-URL:https://www.visitlaramie.org/event/merry-christmas-from-laramie-wyoming/39450/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270106
 DESCRIPTION:Cowgirl Basketball vs. Hawaii\nMore info: https://www.visitlaramie.org/event/cowgirl-basketball-vs-hawaii/39716/\nImage: https://assets.simpleviewinc.com/simpleview/image/upload/crm/laramiewy/Screenshot-2026-01-22-124351_087F1855-00A9-B26F-2191A5CE0EF3F39B_08aaed7c-afd1-21ec-e56b68b26afd1660.png\nCategories: Community\, University of Wyoming\, Sports
 GEO:41.313459;-105.561558
